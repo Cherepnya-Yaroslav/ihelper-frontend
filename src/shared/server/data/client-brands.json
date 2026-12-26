@@ -1,0 +1,2551 @@
+{
+  "updatedAt": "2026-12-08T11:35:13.143Z",
+  "tasks": [
+    {
+      "id": 339577984,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://wisentrus.ru/?ysclid=mryne69r9d449921082"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "WISENT"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294935,
+              "name": "WISENT.webp",
+              "md5": "1B4049DC3F9AB0897BFF3BC88901C4C0",
+              "size": 4948
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 339616934,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://bbk.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "BBK"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294954,
+              "name": "BBK.svg",
+              "md5": "2248794C0E0DD9275E046C0F8946A381",
+              "size": 1802
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 344753797,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://аквафор.shop/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Аквафор"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295160,
+              "name": "Аквафор.svg",
+              "md5": "55D94B018993ADD315BA6189B310E4D8",
+              "size": 60789
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345448846,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ТЕХУБОРКА"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345448850,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://combatmarkt.com/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "combatmarkt"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345448867,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://stile.me/?ysclid=mt05wraelb933354960"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Stile.me"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294958,
+              "name": "Stile.me.png",
+              "md5": "30B258FF70CE96B14117BE2C52D328D6",
+              "size": 1365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345448948,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SmartTehnik"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345448960,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.terra-gsm.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Terra-gsm"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345448989,
+      "fields": [
+        {
+          "id": 3,
+          "value": "нет"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SokolStore"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449007,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "VitaFormula"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449052,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://aromaresurs.com/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Арома игры и колоды"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449091,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.eapteka.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ЕАПТЕКА"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449096,
+      "fields": [
+        {
+          "id": 3,
+          "value": "нету"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "uniseller"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449125,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://pilomaterialov.net/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Иван Пиломатериалов"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449143,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Smart-Xiaomi"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449150,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://xn-----7kcba4bcrfzt.xn--p1ai/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Bunker Comp"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449195,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://bonecrusher.ru/?ckattempt=1; https://waste-maid.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "BONECRUSHER; Waste Maid"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449212,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.velosklad.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "velosklad"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449248,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.mebel--24.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Мебель24"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294967,
+              "name": "Мебель24.png",
+              "md5": "5D10A9288C4A12FF7CD36F6929A2416D",
+              "size": 16690
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449251,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://mebelnovelti.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Novelti Rus"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294976,
+              "name": "Novelti Rus.jpg",
+              "md5": "728E79514AF16879FE48217EC810F53F",
+              "size": 10073
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449258,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Мебель Эталон"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449264,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://dekomod.ru"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ДЕКОМОД"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294981,
+              "name": "ДЕКОМОД.svg",
+              "md5": "66D7EA8CC6F74C5670C1E56340BA7399",
+              "size": 4855
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449276,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://profiandhobby.ru/?ysclid=mryndcru8b729589971"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "PROFI&HOBBY; ЕСТЬ ИДЕЯ"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294985,
+              "name": "PROFI&HOBBY_ ЕСТЬ ИДЕЯ.png",
+              "md5": "0ABB5DAEC8E37767CBED55AB3D6D8BB3",
+              "size": 12228
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449282,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://dmsky.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Скай"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473294988,
+              "name": "Скай.png",
+              "md5": "438C2739BAB840E1F5EA399D9204086E",
+              "size": 11335
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449292,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://zooteca.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Zooteka"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449328,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://linzispb.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "LinziSPb"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449345,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://restartbio.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "RESTARTBIO"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295007,
+              "name": "RESTARTBIO.svg",
+              "md5": "261DB5944267F517B9F766281BB3E917",
+              "size": 5533
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449352,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://maytoni.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "MAYTONI"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295011,
+              "name": "MAYTONI.svg",
+              "md5": "B2D9519D238046331AA88448A0E61965",
+              "size": 2717
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449371,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://voltum.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "VOLTUM"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449412,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.daewoo-shop.com/?ysclid=mrypb1n72a85416990"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "DAEWOO"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295016,
+              "name": "DAEWOO.svg",
+              "md5": "BF53A26ECDE8ACEDF25D7E5477457A68",
+              "size": 16285
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449425,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://lacoste.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Lacoste"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295037,
+              "name": "Lacoste.svg",
+              "md5": "8D68C9B24113C3888C4A0B74FD841F5A",
+              "size": 6326
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449429,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://street-beat.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Street Beat"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449444,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://delvento.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "DELVENTO"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449474,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://kiwi.com.tr/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "KIWI"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295055,
+              "name": "KIWI.png",
+              "md5": "9B30303511443A3B09777F692481FFBC",
+              "size": 3104
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449478,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://feelz.com/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "FEELZ"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449486,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://ginzzu.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "GiNZZU"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449507,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://diamant-online.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "DIAMANT-ONLINE"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295058,
+              "name": "DIAMANT-ONLINE.svg",
+              "md5": "0CD93ACAEE9F10BF8F7B122784E3BDCE",
+              "size": 13858
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449513,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://byvipe.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "VIPE Sound"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295066,
+              "name": "VIPE Sound.png",
+              "md5": "FB41AD67E1B0C977E38D9943256B9493",
+              "size": 5420
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449516,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://superstep.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SuperStep"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295070,
+              "name": "SuperStep.svg",
+              "md5": "4A92C083ECF869D2DDC3AB740BED443D",
+              "size": 3251
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449520,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://kupi-moyki.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Kupi-moyki"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449524,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://aura-line.ru/about/?ysclid=mryp35s0lb504802873"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "FAURAPLUS"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449534,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.ozon.ru/seller/sanimport-santehnika-iz-evropy/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "СанИмпорт"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449536,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.velostrana.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ВелоСтрана"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295075,
+              "name": "ВелоСтрана.svg",
+              "md5": "B3EC12B9006214FBEB84C2E9F0461B6D",
+              "size": 10930
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449539,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://marshall.parts/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "MARSHALL"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295079,
+              "name": "MARSHALL.svg",
+              "md5": "4B5DE42A31DC774B79899DCF23E3C01B",
+              "size": 16533
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449568,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.metta.ru"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Метта"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295085,
+              "name": "Метта.svg",
+              "md5": "AAFD9FD3803543806F23EA299D017EB6",
+              "size": 17822
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449580,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://apteki.medsi.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Аптеки.Медси"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449583,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://zdravcity.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ЗдравСити"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295086,
+              "name": "ЗдравСити.svg",
+              "md5": "9ABA260DC2827E2AED47E8E6210DA0A3",
+              "size": 3946
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449587,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://polaris.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "POLARIS"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449591,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://lite-mobile.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Lite-Mobile"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295098,
+              "name": "Lite-Mobile.jpg",
+              "md5": "6F14ED783DB89707CCE7AD2C81EDBBA0",
+              "size": 15725
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449597,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://ru.hisense.com/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Hisense"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295101,
+              "name": "Hisense.svg",
+              "md5": "7399A3A624AEC0342B1796F9A7DD1DC5",
+              "size": 3892
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449600,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://vitaminonline.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Витамин Онлайн"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449607,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://fitnes-store.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "FitnessStore"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295106,
+              "name": "FitnessStore.png",
+              "md5": "D2E1721077550F2062ECE53AE9A1E8DC",
+              "size": 20192
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 345449609,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://polza.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ПОЛЬЗА"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449614,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SUN FLOWER"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449623,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://vitameal.com/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ЗОЖ; VitaMeal"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 345449629,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://polza.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ПОЛЬЗА.РУ"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 355159485,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://lite-mobile.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Lite-Mobile"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295114,
+              "name": "Lite-Mobile.jpg",
+              "md5": "6F14ED783DB89707CCE7AD2C81EDBBA0",
+              "size": 15725
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 355193533,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://сандэйс.рф/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Sundays"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 355688460,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Анимал; Animal City"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 363920802,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://scorpena.ru"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SCORPENA"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473293822,
+              "name": "SCORPENA.svg",
+              "md5": "D87111F5A250CBF008AC028A4D2BACC6",
+              "size": 23017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 364114842,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://labbra.ru/ https://gretta.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "LABBRA"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365490447,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://happykon.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Happycon"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365490876,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Лайф Энерджи; Мебельная Гармония"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365493105,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.pult.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "PULT.ru"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365493856,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://polaris.ru/?ysclid=mt73r26o3z802029097"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "POLARIS"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365493962,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.svyazon.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Связь.ON"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365494096,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://active-season.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Kinderovich; Активный сезон"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295123,
+              "name": "Kinderovich_ Активный сезон.svg",
+              "md5": "1AC4E05785DA91859FB3F7DE1E47926D",
+              "size": 23026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 365494134,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://moleco.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Moleco"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295129,
+              "name": "Moleco.svg",
+              "md5": "4888AF3F080F82B2E9990939B7898EB4",
+              "size": 111315
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 365494418,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Техно.Град"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365494461,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "DS Mobile"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 365495587,
+      "fields": [
+        {
+          "id": 3,
+          "value": "http://sundays-sport.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "SUNDAYS"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 370728802,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://solefresh.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Sole Fresh"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295138,
+              "name": "Sole Fresh.webp",
+              "md5": "83542171F79C3ECDFE8357DE154E95DF",
+              "size": 6946
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 371678638,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://www.holodilnik.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Холодильник.ру"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295147,
+              "name": "Холодильник.ру.svg",
+              "md5": "DCC0CA94EAA5D57C0FA0546CBA63FE06",
+              "size": 25074
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 371692158,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://amazingred.ru/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Amazing Red"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 373232141,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "Чисто.Хаб"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 373256580,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://vetfarm52.ru/?ysclid=mst1y9gnml554304270"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "ВетФармПродукт"
+        },
+        {
+          "id": 100,
+          "value": [
+            {
+              "id": 473295149,
+              "name": "ВетФармПродукт.jpg",
+              "md5": "40E1D84D17DD2AA6C4B4B9AE9236A274",
+              "size": 25425
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 375527933,
+      "fields": [
+        {
+          "id": 3
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "3_SmartEffect"
+        },
+        {
+          "id": 100
+        }
+      ]
+    },
+    {
+      "id": 392393455,
+      "fields": [
+        {
+          "id": 3,
+          "value": "https://pittools.ru/wherebuy/"
+        },
+        {
+          "id": 14,
+          "value": {
+            "choice_id": 16,
+            "choice_ids": [
+              16
+            ],
+            "choice_names": [
+              "Сотрудничаем"
+            ]
+          }
+        },
+        {
+          "id": 99,
+          "value": "P.I.T."
+        },
+        {
+          "id": 100
+        }
+      ]
+    }
+  ],
+  "hints": {
+    "1b4049dc3f9ab0897bff3bc88901c4c0": {
+      "tone": "light"
+    },
+    "2248794c0e0dd9275e046c0f8946a381": {
+      "tone": "dark"
+    },
+    "55d94b018993add315ba6189b310e4d8": {
+      "tone": "light"
+    },
+    "30b258ff70ce96b14117be2c52d328d6": {
+      "tone": "light"
+    },
+    "5d10a9288c4a12ff7cd36f6929a2416d": {
+      "tone": "light"
+    },
+    "728e79514af16879fe48217ec810f53f": {
+      "tone": "light"
+    },
+    "66d7ea8cc6f74c5670c1e56340ba7399": {
+      "tone": "light"
+    },
+    "0abb5daec8e37767cbed55ab3d6d8bb3": {
+      "tone": "light",
+      "brand": "PROFI&HOBBY"
+    },
+    "438c2739bab840e1f5ea399d9204086e": {
+      "tone": "light"
+    },
+    "261db5944267f517b9f766281bb3e917": {
+      "tone": "light"
+    },
+    "b2d9519d238046331aa88448a0e61965": {
+      "tone": "light"
+    },
+    "bf53a26ecde8acedf25d7e5477457a68": {
+      "tone": "light"
+    },
+    "8d68c9b24113c3888c4a0b74fd841f5a": {
+      "tone": "dark"
+    },
+    "9b30303511443a3b09777f692481ffbc": {
+      "tone": "dark"
+    },
+    "0cd93acaee9f10bf8f7b122784e3bdce": {
+      "tone": "light"
+    },
+    "fb41ad67e1b0c977e38d9943256b9493": {
+      "tone": "light"
+    },
+    "4a92c083ecf869d2ddc3ab740bed443d": {
+      "tone": "light"
+    },
+    "b3ec12b9006214fbeb84c2e9f0461b6d": {
+      "tone": "light"
+    },
+    "4b5de42a31dc774b79899dcf23e3c01b": {
+      "tone": "light"
+    },
+    "aafd9fd3803543806f23ea299d017eb6": {
+      "tone": "light"
+    },
+    "9aba260dc2827e2aed47e8e6210da0a3": {
+      "tone": "dark"
+    },
+    "6f14ed783db89707cce7ad2c81edbba0": {
+      "tone": "light"
+    },
+    "7399a3a624aec0342b1796f9a7dd1dc5": {
+      "tone": "light"
+    },
+    "d2e1721077550f2062ece53ae9a1e8dc": {
+      "tone": "light"
+    },
+    "d87111f5a250cbf008ac028a4d2bacc6": {
+      "tone": "light"
+    },
+    "1ac4e05785da91859fb3f7de1e47926d": {
+      "tone": "light",
+      "brand": "Активный сезон"
+    },
+    "4888af3f080f82b2e9990939b7898eb4": {
+      "tone": "light"
+    },
+    "83542171f79c3ecdfe8357de154e95df": {
+      "tone": "light"
+    },
+    "dcc0ca94eaa5d57c0fa0546cba63fe06": {
+      "tone": "light"
+    },
+    "40e1d84d17dd2aa6c4b4b9ae9236a274": {
+      "tone": "light"
+    }
+  },
+  "localLogos": {
+    "1b4049dc3f9ab0897bff3bc88901c4c0": "/img/clients/crm/1b4049dc3f9ab0897bff3bc88901c4c0.webp",
+    "2248794c0e0dd9275e046c0f8946a381": "/img/clients/crm/2248794c0e0dd9275e046c0f8946a381.svg",
+    "55d94b018993add315ba6189b310e4d8": "/img/clients/crm/55d94b018993add315ba6189b310e4d8.svg",
+    "30b258ff70ce96b14117be2c52d328d6": "/img/clients/crm/30b258ff70ce96b14117be2c52d328d6.png",
+    "5d10a9288c4a12ff7cd36f6929a2416d": "/img/clients/crm/5d10a9288c4a12ff7cd36f6929a2416d.png",
+    "728e79514af16879fe48217ec810f53f": "/img/clients/crm/728e79514af16879fe48217ec810f53f.jpg",
+    "66d7ea8cc6f74c5670c1e56340ba7399": "/img/clients/crm/66d7ea8cc6f74c5670c1e56340ba7399.svg",
+    "0abb5daec8e37767cbed55ab3d6d8bb3": "/img/clients/crm/0abb5daec8e37767cbed55ab3d6d8bb3.png",
+    "438c2739bab840e1f5ea399d9204086e": "/img/clients/crm/438c2739bab840e1f5ea399d9204086e.png",
+    "261db5944267f517b9f766281bb3e917": "/img/clients/crm/261db5944267f517b9f766281bb3e917.svg",
+    "b2d9519d238046331aa88448a0e61965": "/img/clients/crm/b2d9519d238046331aa88448a0e61965.svg",
+    "bf53a26ecde8acedf25d7e5477457a68": "/img/clients/crm/bf53a26ecde8acedf25d7e5477457a68.svg",
+    "8d68c9b24113c3888c4a0b74fd841f5a": "/img/clients/crm/8d68c9b24113c3888c4a0b74fd841f5a.svg",
+    "9b30303511443a3b09777f692481ffbc": "/img/clients/crm/9b30303511443a3b09777f692481ffbc.png",
+    "0cd93acaee9f10bf8f7b122784e3bdce": "/img/clients/crm/0cd93acaee9f10bf8f7b122784e3bdce.svg",
+    "fb41ad67e1b0c977e38d9943256b9493": "/img/clients/crm/fb41ad67e1b0c977e38d9943256b9493.png",
+    "4a92c083ecf869d2ddc3ab740bed443d": "/img/clients/crm/4a92c083ecf869d2ddc3ab740bed443d.svg",
+    "b3ec12b9006214fbeb84c2e9f0461b6d": "/img/clients/crm/b3ec12b9006214fbeb84c2e9f0461b6d.svg",
+    "4b5de42a31dc774b79899dcf23e3c01b": "/img/clients/crm/4b5de42a31dc774b79899dcf23e3c01b.svg",
+    "aafd9fd3803543806f23ea299d017eb6": "/img/clients/crm/aafd9fd3803543806f23ea299d017eb6.svg",
+    "9aba260dc2827e2aed47e8e6210da0a3": "/img/clients/crm/9aba260dc2827e2aed47e8e6210da0a3.svg",
+    "6f14ed783db89707cce7ad2c81edbba0": "/img/clients/crm/6f14ed783db89707cce7ad2c81edbba0.jpg",
+    "7399a3a624aec0342b1796f9a7dd1dc5": "/img/clients/crm/7399a3a624aec0342b1796f9a7dd1dc5.svg",
+    "d2e1721077550f2062ece53ae9a1e8dc": "/img/clients/crm/d2e1721077550f2062ece53ae9a1e8dc.png",
+    "d87111f5a250cbf008ac028a4d2bacc6": "/img/clients/crm/d87111f5a250cbf008ac028a4d2bacc6.svg",
+    "1ac4e05785da91859fb3f7de1e47926d": "/img/clients/crm/1ac4e05785da91859fb3f7de1e47926d.svg",
+    "4888af3f080f82b2e9990939b7898eb4": "/img/clients/crm/4888af3f080f82b2e9990939b7898eb4.svg",
+    "83542171f79c3ecdfe8357de154e95df": "/img/clients/crm/83542171f79c3ecdfe8357de154e95df.webp",
+    "dcc0ca94eaa5d57c0fa0546cba63fe06": "/img/clients/crm/dcc0ca94eaa5d57c0fa0546cba63fe06.svg",
+    "40e1d84d17dd2aa6c4b4b9ae9236a274": "/img/clients/crm/40e1d84d17dd2aa6c4b4b9ae9236a274.jpg"
+  }
+}

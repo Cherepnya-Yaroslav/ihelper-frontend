@@ -1,0 +1,17 @@
+.art {
+  width: 100%;
+  aspect-ratio: 1.13;
+  background-repeat: no-repeat;
+  background-size: 400% 300%;
+  mix-blend-mode: multiply;
+}
+.art[data-product="bicycle"] {
+  background-size: 369% 300%;
+  aspect-ratio: 1.22;
+}
+.art[data-product="shoe"] {
+  background-size: 380% 300%;
+}
+.art[data-product="nutrition"] {
+  background-size: 450% 300%;
+}

@@ -1,0 +1,21 @@
+.shell {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--landing-inter), system-ui, sans-serif;
+  line-height: 1.5;
+}
+.shell:not([data-showcase]) {
+  background: #0b0e14;
+  color: #f3f6fb;
+}
+.shell[data-showcase] { color-scheme: light; }
+.main { flex: 1; min-width: 0; width: 100%; }
+.centered { display: grid; place-items: center; padding: 32px 20px; }
+.main :is(h1, h2, h3) { text-wrap: balance; overflow-wrap: anywhere; }
+.main :is(p, a, strong) { overflow-wrap: break-word; }
+.main :is(button, input) { font-family: inherit; }
+.main :is(a, button, input):focus-visible { outline: 2px solid #9ec0ff; outline-offset: 3px; }
+.centered :is(a, button, input):focus-visible { outline-color: var(--action); }
+.main button { cursor: pointer; }
+@media (max-width: 640px) { .centered { padding: 24px 16px; } }

@@ -1,0 +1,43 @@
+.hint {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  pointer-events: none;
+  background: rgb(37 99 235 / 9%);
+}
+.hint > svg {
+  position: absolute;
+  width: clamp(29px, 2.7vw, 40px);
+  height: auto;
+  right: var(--hint-right, 4px);
+  top: 58%;
+  fill: var(--action);
+  stroke: white;
+  filter: drop-shadow(0 2px 3px #15347873);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hint {
+    --cycle: 5.4s;
+    animation: highlight var(--cycle) ease-in-out .55s infinite both;
+  }
+  .hint > svg {
+    animation: point var(--cycle) cubic-bezier(.23, 1, .32, 1) .55s infinite both;
+  }
+  @keyframes highlight {
+    0%, 76%, 100% { opacity: 0; }
+    6%, 68% { opacity: 1; }
+  }
+  @keyframes point {
+    0% { transform: translate(15px, 12px); }
+    14%, 68% { transform: translate(0, 0); }
+    76%, 100% { transform: translate(8px, 6px); }
+  }
+}
+@media (hover: hover) {
+  :is(a, button):hover > .hint { display: none; }
+}
+:global(body:has([role="dialog"]:not([hidden]), #mobile-navigation, [data-platform-menu])) .hint,
+:is([aria-expanded="true"], :focus-visible) > .hint {
+  display: none;
+}

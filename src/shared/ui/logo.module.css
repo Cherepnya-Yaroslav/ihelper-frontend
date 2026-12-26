@@ -1,0 +1,21 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  width: clamp(144px, 13.25vw, 212px);
+  min-height: 38px;
+  flex-shrink: 0;
+}
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+:global([data-showcase]) .logo img {
+  filter: none;
+}
+@media (max-width: 480px) {
+  .logo {
+    width: clamp(112px, 34vw, 144px);
+  }
+}

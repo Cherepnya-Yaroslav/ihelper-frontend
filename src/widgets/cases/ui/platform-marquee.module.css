@@ -1,0 +1,39 @@
+.marquee .badge {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  gap: 4px;
+  color: #565963;
+  font-weight: 700;
+  font-size: 19px;
+  transition: color 180ms ease-out;
+}
+.marquee .badge:focus-visible { outline-offset: -3px; border-radius: 10px; }
+.marquee .badge:is(:hover, :focus-visible) { color: var(--action-strong); }
+.logo {
+  width: min(80%, 146px);
+  height: clamp(26px, 2.25vw, 36px);
+  mix-blend-mode: multiply;
+}
+.logo[fill]:not([fill="none"]),
+.logo :where([fill]:not([fill="none"], defs *, mask *, clipPath *)) {
+  fill: currentColor;
+}
+.logo [fill="#fff" i]:not(defs *, mask *, clipPath *),
+.marquee [data-platform="yandex-market"] [fill="#fd0" i],
+.marquee [data-platform="yandex-direct"] [fill^="url("] {
+  fill: white;
+}
+/* Use the unboxed wordmark, cropped to its lettering in the SVG viewBox. */
+.marquee [data-platform="vseinstrumenti"] [fill="#d60000" i] { display: none; }
+.marquee [data-platform="vseinstrumenti"] [fill="#fff" i] { fill: currentColor; }
+.marquee :is([data-platform="vseinstrumenti"], [data-platform="magnit-market"]) .logo {
+  height: clamp(32px, 2.65vw, 42px);
+}
+.marquee [data-platform="sportmaster"] .logo { height: 42px; }
+.marquee [data-platform="mvideo-eldorado"] .logo { width: 90%; }
+.marquee :is([data-platform="ozon"], [data-platform="avito"]) .logo { width: 64%; }
+.marquee [data-platform="dzen"] .logo { width: 36px; height: 36px; }

@@ -1,0 +1,28 @@
+.page {
+  width: var(--frame);
+  margin-inline: auto;
+  padding-block: var(--headspace) 16px;
+  --info-gap: clamp(16px, 1.6vw, 26px);
+  --info-radius: clamp(18px, 1.65vw, 26px);
+}
+.page h1 {
+  color: #000;
+  font-size: clamp(44px, min(6.7vw, 10svh), 100px);
+  margin-bottom: clamp(24px, 4svh, 42px);
+}
+.art {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: left top / 200% 200% no-repeat;
+  mix-blend-mode: multiply;
+}
+.art[data-subject="yandex-delivery"] { background-position: right top; }
+.art[data-subject="yandex-kit"] { background-position: left bottom; }
+.art[data-subject="documents"] { background-position: right bottom; }
+
+@media (max-width: 700px) {
+  .page h1 {
+    font-size: clamp(30px, 8.6vw, 36px);
+    line-height: 1.02;
+  }
+}

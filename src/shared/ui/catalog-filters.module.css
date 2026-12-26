@@ -1,0 +1,99 @@
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(6px, 1svh, 12px);
+  margin-bottom: clamp(12px, 2svh, 24px);
+  position: relative;
+  z-index: 1;
+}
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-bottom: 6px;
+  color: var(--subtle);
+  font-size: 14px;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.titleRow [role="status"] { margin-left: auto; }
+.bar, .platforms {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(6px, .6vw, 10px);
+}
+.platforms {
+  margin-left: auto;
+  flex: none;
+}
+@media (min-width: 761px) {
+  .platforms { --reset-width: 44px; }
+  .platforms > button { width: var(--reset-width); }
+  .platforms:not(:has(> button))::before {
+    content: "";
+    width: var(--reset-width);
+  }
+  .bar > [role="tablist"]:has(> :nth-child(6)) { flex-wrap: wrap; }
+}
+@media (min-width: 1311px) {
+  .platforms { --reset-width: 104px; }
+}
+.bar > [role="tablist"] {
+  margin-bottom: 0;
+  gap: clamp(6px, .6vw, 10px);
+  flex-wrap: nowrap;
+}
+.header [role="tablist"] [role="tab"] {
+  border-radius: 12px;
+  min-height: 44px;
+  padding: 8px clamp(8px, .78vw, 14px);
+  border: 1px solid #dfe7fa;
+  color: var(--ink);
+  background: linear-gradient(125deg, #fff, #eff4ff);
+  font-size: clamp(14px, 1.08vw, 17px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.header [role="tablist"] [role="tab"][aria-selected="true"] {
+  background: var(--shade);
+  border-color: var(--action);
+  color: white;
+}
+.header [role="tablist"] [role="tab"]:hover { border-color: var(--action); }
+@media (min-width: 761px) and (max-height: 795px) {
+  .header { gap: 6px; margin-bottom: 12px; }
+  .titleRow { margin-bottom: 4px; }
+}
+@media (max-width: 930px) {
+  .header [role="tablist"] [role="tab"] { padding-inline: 7px; font-size: 13px; }
+  .titleRow { column-gap: 6px; font-size: 13px; }
+}
+@media (max-width: 991px) {
+  .header { z-index: 10; gap: 6px; margin-bottom: 8px; }
+  .bar { display: flex; }
+  .platforms { display: contents; }
+  .platforms:not(:has(> button))::before { content: none; }
+  .platforms > button { order: 2; width: 44px; }
+  .platforms > button span { display: none; }
+  :global(#cases-panel) .header { display: contents; }
+  :global(#cases-panel) .bar {
+    position: sticky;
+    top: calc(var(--header-h) - 4px);
+    z-index: 10;
+    padding-block: 6px;
+    margin-bottom: 2px;
+    background: #f6f8ff;
+  }
+}
+/* The server renders desktop tabs until the viewport is known. Reserve the mobile row. */
+@media (max-width: 991px) {
+  .bar:has(> [role="tablist"]) {
+    visibility: hidden;
+    height: 44px;
+    overflow: hidden;
+  }
+}

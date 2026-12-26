@@ -1,0 +1,304 @@
+@import "tailwindcss";
+@import "./fonts.css";
+@import "./showcase.css";
+
+:root {
+  --white: #ffffff;
+  --black: #000000;
+  --light: #f0f1fa;
+  --text-green: #1c412c;
+  --text-secondary: #585858;
+  --text-dark-blue: #274261;
+  --primary-blue: #5565f7;
+  --primary-black: #363636;
+  --primary-green: #40e685;
+  --primary-grey: #4c4e5a;
+  --secondary-grey: #e4e5f2;
+  --border: #ebebeb;
+}
+
+@theme inline {
+  --breakpoint-xs: 414px;
+  --breakpoint-ms: 576px;
+  --breakpoint-sm: 768px;
+  --breakpoint-md: 992px;
+  --breakpoint-xl: 1160px;
+  --breakpoint-2xl: 1280px;
+  --font-ruberoid:
+    "Ruberoid", -apple-system,
+    BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  --font-segoe-ui:
+    "Segoe-UI", -apple-system,
+    BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+@layer utilities {
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+
+    50% {
+      transform: translateX(-50%);
+    }
+
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 30s linear
+      infinite;
+  }
+}
+
+@utility no-scrollbar {
+  @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+
+html,
+body {
+  -webkit-text-size-adjust: none;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #46536a #0b0e14;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0e14;
+}
+::-webkit-scrollbar-thumb {
+  border: 2px solid #0b0e14;
+  border-radius: 8px;
+  background: #46536a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6a7890;
+}
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@supports not (overflow: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
+
+body {
+  @apply font-segoe-ui;
+}
+
+.site-shell {
+  --light: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --text-secondary: rgba(
+    255,
+    255,
+    255,
+    0.58
+  );
+  --primary-black: #ffffff;
+  --primary-grey: rgba(
+    255,
+    255,
+    255,
+    0.62
+  );
+  --secondary-grey: rgba(
+    255,
+    255,
+    255,
+    0.08
+  );
+  color: #f3f6fb;
+  background: #0b0e14;
+  font-family:
+    var(--landing-inter), system-ui,
+    sans-serif;
+}
+
+.site-shell::before {
+  display: none;
+}
+
+.site-shell .font-title {
+  color: #ffffff;
+}
+
+.site-shell .font-subtitle {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.site-shell .prose {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.site-shell .prose h1,
+.site-shell .prose h2,
+.site-shell .prose h3,
+.site-shell .prose h4,
+.site-shell .prose h5,
+.site-shell .prose h6 {
+  color: #ffffff !important;
+}
+
+.site-shell .prose p,
+.site-shell .prose ul,
+.site-shell .prose ol,
+.site-shell .prose li {
+  color: rgba(
+    255,
+    255,
+    255,
+    0.68
+  ) !important;
+}
+
+.site-shell .prose strong,
+.site-shell .prose a {
+  color: #ffffff;
+}
+
+.heading {
+  @apply flex flex-col gap-1.5;
+}
+
+.font-title {
+  @apply text-3xl ms:text-[34px] leading-8 ms:leading-[44px] text-[var(--primary-black)] font-ruberoid font-extrabold text-center;
+}
+
+.font-subtitle {
+  @apply text-lg text-[var(--primary-grey)] font-segoe-ui font-light text-center;
+}
+
+/* Специфичные стили для Chrome и WebKit браузеров */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .font-subtitle {
+    font-weight: 300 !important;
+    font-family:
+      "Segoe-UI",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI Light",
+      system-ui,
+      sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.page-container {
+  @apply max-w-[var(--breakpoint-2xl)] w-full mx-auto px-4;
+}
+
+.blog-container {
+  @apply max-w-[calc(var(--breakpoint-xl)+2rem)] w-full mx-auto px-4;
+}
+
+.large-container {
+  @apply max-w-[calc(var(--breakpoint-2xl)+2rem)] w-full mx-auto px-4;
+}
+
+.prose {
+  h1,
+  h2,
+  h3 h4,
+  h5,
+  h6 {
+    @apply text-[var(--primary-black)] font-ruberoid font-extrabold;
+  }
+
+  h4,
+  h5,
+  h6 {
+    @apply text-base;
+  }
+
+  h1 {
+    @apply text-2xl font-bold;
+
+    &:not(:first-child) {
+      @apply mt-18;
+    }
+  }
+
+  h2 {
+    @apply text-xl font-bold;
+
+    &:not(:first-child) {
+      @apply mt-12;
+    }
+  }
+
+  h3 {
+    @apply text-lg font-semibold;
+
+    &:not(:first-child) {
+      @apply mt-9;
+    }
+  }
+
+  h4 {
+    @apply text-base font-semibold;
+
+    &:not(:first-child) {
+      @apply mt-8;
+    }
+  }
+
+  p {
+    &:not(:first-child) {
+      @apply mt-4;
+    }
+  }
+
+  p,
+  ul,
+  ol {
+    @apply text-[var(--primary-grey)];
+  }
+
+  li {
+    @apply py-1.5;
+  }
+
+  ul,
+  ol {
+    @apply py-4 grid pl-4 ml-4;
+  }
+
+  ul {
+    @apply list-disc;
+  }
+
+  ol {
+    @apply list-decimal;
+  }
+
+  /* Скрываем элементы времени чтения */
+  .rt-time,
+  .rt-label,
+  [class*="rt-"] {
+    display: none !important;
+  }
+}
+
+/* Avoid a single word stranded on the last line of headings and prose. */
+:where(h1, h2, h3, h4, p, blockquote, figcaption) {
+  text-wrap: pretty;
+}

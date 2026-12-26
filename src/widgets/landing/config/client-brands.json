@@ -1,0 +1,456 @@
+{
+  "updatedAt": "2026-12-08T11:35:13.143Z",
+  "brands": [
+    {
+      "id": "brand-13sdm4e",
+      "name": "WISENT",
+      "website": "https://wisentrus.ru/?ysclid=mryne69r9d449921082",
+      "logoSrc": "/img/clients/crm/1b4049dc3f9ab0897bff3bc88901c4c0.webp",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-e1p3i2",
+      "name": "BBK",
+      "website": "https://bbk.ru/",
+      "logoSrc": "/img/clients/crm/2248794c0e0dd9275e046c0f8946a381.svg",
+      "logoTone": "dark"
+    },
+    {
+      "id": "brand-qecxny",
+      "name": "Аквафор",
+      "website": "https://xn--80aaf5awm0a.shop/",
+      "logoSrc": "/img/clients/crm/55d94b018993add315ba6189b310e4d8.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-129bdh",
+      "name": "ТЕХУБОРКА"
+    },
+    {
+      "id": "brand-1es8esc",
+      "name": "combatmarkt",
+      "website": "https://combatmarkt.com/"
+    },
+    {
+      "id": "brand-axju1l",
+      "name": "Stile.me",
+      "website": "https://stile.me/?ysclid=mt05wraelb933354960",
+      "logoSrc": "/img/clients/crm/30b258ff70ce96b14117be2c52d328d6.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-167ytgx",
+      "name": "SmartTehnik"
+    },
+    {
+      "id": "brand-1x0bywq",
+      "name": "Terra-gsm",
+      "website": "https://www.terra-gsm.ru/"
+    },
+    {
+      "id": "brand-tt75b8",
+      "name": "SokolStore"
+    },
+    {
+      "id": "brand-1sqieep",
+      "name": "VitaFormula"
+    },
+    {
+      "id": "brand-1ddmwr6",
+      "name": "Арома игры и колоды",
+      "website": "https://aromaresurs.com/"
+    },
+    {
+      "id": "brand-lky96q",
+      "name": "ЕАПТЕКА",
+      "website": "https://www.eapteka.ru/"
+    },
+    {
+      "id": "brand-12vfkiq",
+      "name": "uniseller"
+    },
+    {
+      "id": "brand-114de8t",
+      "name": "Иван Пиломатериалов",
+      "website": "https://pilomaterialov.net/"
+    },
+    {
+      "id": "brand-blvths",
+      "name": "Smart-Xiaomi"
+    },
+    {
+      "id": "brand-c4qows",
+      "name": "Bunker Comp",
+      "website": "https://xn-----7kcba4bcrfzt.xn--p1ai/"
+    },
+    {
+      "id": "brand-16wprb2",
+      "name": "BONECRUSHER",
+      "website": "https://bonecrusher.ru/?ckattempt=1"
+    },
+    {
+      "id": "brand-9bvwkt",
+      "name": "Waste Maid",
+      "website": "https://waste-maid.ru/"
+    },
+    {
+      "id": "brand-w1z7zy",
+      "name": "velosklad",
+      "website": "https://www.velosklad.ru/"
+    },
+    {
+      "id": "brand-4v5uzn",
+      "name": "Мебель24",
+      "website": "https://www.mebel--24.ru/",
+      "logoSrc": "/img/clients/crm/5d10a9288c4a12ff7cd36f6929a2416d.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-rkztjt",
+      "name": "Novelti Rus",
+      "website": "https://mebelnovelti.ru/",
+      "logoSrc": "/img/clients/crm/728e79514af16879fe48217ec810f53f.jpg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-pavo2i",
+      "name": "Мебель Эталон"
+    },
+    {
+      "id": "brand-14tll2q",
+      "name": "ДЕКОМОД",
+      "website": "https://dekomod.ru/",
+      "logoSrc": "/img/clients/crm/66d7ea8cc6f74c5670c1e56340ba7399.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-pxxr5h",
+      "name": "PROFI&HOBBY",
+      "website": "https://profiandhobby.ru/?ysclid=mryndcru8b729589971",
+      "logoSrc": "/img/clients/crm/0abb5daec8e37767cbed55ab3d6d8bb3.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-1lqwdrd",
+      "name": "ЕСТЬ ИДЕЯ"
+    },
+    {
+      "id": "brand-7pm76s",
+      "name": "Скай",
+      "website": "https://dmsky.ru/",
+      "logoSrc": "/img/clients/crm/438c2739bab840e1f5ea399d9204086e.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-g1gx7y",
+      "name": "Zooteka",
+      "website": "https://zooteca.ru/"
+    },
+    {
+      "id": "brand-xblfik",
+      "name": "LinziSPb",
+      "website": "https://linzispb.ru/"
+    },
+    {
+      "id": "brand-ea9x28",
+      "name": "RESTARTBIO",
+      "website": "https://restartbio.ru/",
+      "logoSrc": "/img/clients/crm/261db5944267f517b9f766281bb3e917.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-64kmzm",
+      "name": "MAYTONI",
+      "website": "https://maytoni.ru/",
+      "logoSrc": "/img/clients/crm/b2d9519d238046331aa88448a0e61965.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-vhigf0",
+      "name": "VOLTUM",
+      "website": "https://voltum.ru/"
+    },
+    {
+      "id": "brand-fjdyzr",
+      "name": "DAEWOO",
+      "website": "https://www.daewoo-shop.com/?ysclid=mrypb1n72a85416990",
+      "logoSrc": "/img/clients/crm/bf53a26ecde8acedf25d7e5477457a68.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-14up7he",
+      "name": "Lacoste",
+      "website": "https://lacoste.ru/",
+      "logoSrc": "/img/clients/crm/8d68c9b24113c3888c4a0b74fd841f5a.svg",
+      "logoTone": "dark"
+    },
+    {
+      "id": "brand-992mdj",
+      "name": "Street Beat",
+      "website": "https://street-beat.ru/"
+    },
+    {
+      "id": "brand-1ntcu0w",
+      "name": "DELVENTO",
+      "website": "https://delvento.ru/"
+    },
+    {
+      "id": "brand-1cu6g7w",
+      "name": "KIWI",
+      "website": "https://kiwi.com.tr/",
+      "logoSrc": "/img/clients/crm/9b30303511443a3b09777f692481ffbc.png",
+      "logoTone": "dark"
+    },
+    {
+      "id": "brand-1akxygw",
+      "name": "FEELZ",
+      "website": "https://feelz.com/"
+    },
+    {
+      "id": "brand-1y518i4",
+      "name": "GiNZZU",
+      "website": "https://ginzzu.ru/"
+    },
+    {
+      "id": "brand-gac2jy",
+      "name": "DIAMANT-ONLINE",
+      "website": "https://diamant-online.ru/",
+      "logoSrc": "/img/clients/crm/0cd93acaee9f10bf8f7b122784e3bdce.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-wny68a",
+      "name": "VIPE Sound",
+      "website": "https://byvipe.ru/",
+      "logoSrc": "/img/clients/crm/fb41ad67e1b0c977e38d9943256b9493.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-zqdz9u",
+      "name": "SuperStep",
+      "website": "https://superstep.ru/",
+      "logoSrc": "/img/clients/crm/4a92c083ecf869d2ddc3ab740bed443d.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-1gn8j38",
+      "name": "Kupi-moyki",
+      "website": "https://kupi-moyki.ru/"
+    },
+    {
+      "id": "brand-x36ix1",
+      "name": "FAURAPLUS",
+      "website": "https://aura-line.ru/about/?ysclid=mryp35s0lb504802873"
+    },
+    {
+      "id": "brand-z52h5b",
+      "name": "СанИмпорт",
+      "website": "https://www.ozon.ru/seller/sanimport-santehnika-iz-evropy/"
+    },
+    {
+      "id": "brand-15vt8vt",
+      "name": "ВелоСтрана",
+      "website": "https://www.velostrana.ru/",
+      "logoSrc": "/img/clients/crm/b3ec12b9006214fbeb84c2e9f0461b6d.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-1mww51v",
+      "name": "MARSHALL",
+      "website": "https://marshall.parts/",
+      "logoSrc": "/img/clients/crm/4b5de42a31dc774b79899dcf23e3c01b.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-ghz8e6",
+      "name": "Метта",
+      "website": "https://www.metta.ru/",
+      "logoSrc": "/img/clients/crm/aafd9fd3803543806f23ea299d017eb6.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-si3hg8",
+      "name": "Аптеки.Медси",
+      "website": "https://apteki.medsi.ru/"
+    },
+    {
+      "id": "brand-ea4ygm",
+      "name": "ЗдравСити",
+      "website": "https://zdravcity.ru/",
+      "logoSrc": "/img/clients/crm/9aba260dc2827e2aed47e8e6210da0a3.svg",
+      "logoTone": "dark"
+    },
+    {
+      "id": "brand-cnk63a",
+      "name": "POLARIS",
+      "website": "https://polaris.ru/"
+    },
+    {
+      "id": "brand-1gosyi",
+      "name": "Lite-Mobile",
+      "website": "https://lite-mobile.ru/",
+      "logoSrc": "/img/clients/crm/6f14ed783db89707cce7ad2c81edbba0.jpg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-1ee9qdz",
+      "name": "Hisense",
+      "website": "https://ru.hisense.com/",
+      "logoSrc": "/img/clients/crm/7399a3a624aec0342b1796f9a7dd1dc5.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-s6gt2c",
+      "name": "Витамин Онлайн",
+      "website": "https://vitaminonline.ru/"
+    },
+    {
+      "id": "brand-1d2v1ma",
+      "name": "FitnessStore",
+      "website": "https://fitnes-store.ru/",
+      "logoSrc": "/img/clients/crm/d2e1721077550f2062ece53ae9a1e8dc.png",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-3g8999",
+      "name": "ПОЛЬЗА",
+      "website": "https://polza.ru/"
+    },
+    {
+      "id": "brand-1fcpxd4",
+      "name": "SUN FLOWER"
+    },
+    {
+      "id": "brand-ixq19e",
+      "name": "ЗОЖ"
+    },
+    {
+      "id": "brand-benceq",
+      "name": "VitaMeal",
+      "website": "https://vitameal.com/"
+    },
+    {
+      "id": "brand-1wlaq1w",
+      "name": "ПОЛЬЗА.РУ",
+      "website": "https://polza.ru/"
+    },
+    {
+      "id": "brand-1iy6lw",
+      "name": "Sundays",
+      "website": "https://xn--80aipose6f.xn--p1ai/"
+    },
+    {
+      "id": "brand-1ez2yup",
+      "name": "Анимал"
+    },
+    {
+      "id": "brand-1tkswa4",
+      "name": "Animal City"
+    },
+    {
+      "id": "brand-1vvbj4c",
+      "name": "SCORPENA",
+      "website": "https://scorpena.ru/",
+      "logoSrc": "/img/clients/crm/d87111f5a250cbf008ac028a4d2bacc6.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-1sk6zjq",
+      "name": "LABBRA",
+      "website": "https://labbra.ru/"
+    },
+    {
+      "id": "brand-5envs6",
+      "name": "Happycon",
+      "website": "https://happykon.ru/"
+    },
+    {
+      "id": "brand-4nzhss",
+      "name": "Лайф Энерджи"
+    },
+    {
+      "id": "brand-1v850fi",
+      "name": "Мебельная Гармония"
+    },
+    {
+      "id": "brand-1ndcel3",
+      "name": "PULT.ru",
+      "website": "https://www.pult.ru/"
+    },
+    {
+      "id": "brand-p9d7sc",
+      "name": "Связь.ON",
+      "website": "https://www.svyazon.ru/"
+    },
+    {
+      "id": "brand-13mwcv9",
+      "name": "Kinderovich"
+    },
+    {
+      "id": "brand-zng5zl",
+      "name": "Активный сезон",
+      "website": "https://active-season.ru/",
+      "logoSrc": "/img/clients/crm/1ac4e05785da91859fb3f7de1e47926d.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-7luoj8",
+      "name": "Moleco",
+      "website": "https://moleco.ru/",
+      "logoSrc": "/img/clients/crm/4888af3f080f82b2e9990939b7898eb4.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-v32r9f",
+      "name": "Техно.Град"
+    },
+    {
+      "id": "brand-qcx6gi",
+      "name": "DS Mobile"
+    },
+    {
+      "id": "brand-1q1593v",
+      "name": "SUNDAYS",
+      "website": "http://sundays-sport.ru/"
+    },
+    {
+      "id": "brand-kzgfxy",
+      "name": "Sole Fresh",
+      "website": "https://solefresh.ru/",
+      "logoSrc": "/img/clients/crm/83542171f79c3ecdfe8357de154e95df.webp",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-18ogj2w",
+      "name": "Холодильник.ру",
+      "website": "https://www.holodilnik.ru/",
+      "logoSrc": "/img/clients/crm/dcc0ca94eaa5d57c0fa0546cba63fe06.svg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-l8v3xa",
+      "name": "Amazing Red",
+      "website": "https://amazingred.ru/"
+    },
+    {
+      "id": "brand-ikype1",
+      "name": "Чисто.Хаб"
+    },
+    {
+      "id": "brand-15r5ae3",
+      "name": "ВетФармПродукт",
+      "website": "https://vetfarm52.ru/?ysclid=mst1y9gnml554304270",
+      "logoSrc": "/img/clients/crm/40e1d84d17dd2aa6c4b4b9ae9236a274.jpg",
+      "logoTone": "light"
+    },
+    {
+      "id": "brand-ips4gf",
+      "name": "3_SmartEffect"
+    },
+    {
+      "id": "brand-eq7li9",
+      "name": "P.I.T.",
+      "website": "https://pittools.ru/wherebuy/"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid #ffffff17;
+  border-radius: 16px;
+  background: #121722;
+}
+.cta h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+.cta p {
+  margin: 0;
+  color: #98a2b3;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.cta.cta > :is(button, a),
+.more.more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.45;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+.cta.cta > :is(button, a) {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+}
+.cta.cta > :is(button, a):hover {
+  background: #3b82f6;
+}
+.more.more {
+  display: flex;
+  width: fit-content;
+  margin: 16px auto 0;
+  padding: 7px 11px;
+  background: #182030;
+  border-color: #ffffff2e;
+  color: #f3f6fb;
+  font-size: 12px;
+}
+.more.more:hover {
+  border-color: #ffffff52;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta.cta > :is(button, a),
+  .more.more {
+    transition: none;
+  }
+}
+
+
+:global([data-showcase]) .cta {
+  color: var(--ink);
+  background: var(--glass);
+  box-shadow: var(--lift);
+}
+:global([data-showcase]) .cta h2 {
+  font-weight: 750;
+}
+:global([data-showcase]) .cta p {
+  color: var(--subtle);
+}
+:global([data-showcase]) .cta.cta > :is(button, a) {
+  color: #fff;
+  background: var(--action);
+  border-radius: 12px;
+}

@@ -1,0 +1,87 @@
+@font-face {
+  font-family: 'Ruberoid';
+  src: url('/fonts/Ruberoid/Ruberoid-Regular.eot');
+  src: local('Ruberoid'), local('Ruberoid-Regular'),
+  url('/fonts/Ruberoid/Ruberoid-Regular.eot?#iefix') format('embedded-opentype'),
+  url('/fonts/Ruberoid/Ruberoid-Regular.woff2') format('woff2'),
+  url('/fonts/Ruberoid/Ruberoid-Regular.woff') format('woff'),
+  url('/fonts/Ruberoid/Ruberoid-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Ruberoid';
+  src: url('/fonts/Ruberoid/Ruberoid-Medium.eot');
+  src: local('Ruberoid Medium'), local('Ruberoid-Medium'),
+  url('/fonts/Ruberoid/Ruberoid-Medium.eot?#iefix') format('embedded-opentype'),
+  url('/fonts/Ruberoid/Ruberoid-Medium.woff2') format('woff2'),
+  url('/fonts/Ruberoid/Ruberoid-Medium.woff') format('woff'),
+  url('/fonts/Ruberoid/Ruberoid-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Ruberoid Semi';
+  src: url('/fonts/Ruberoid/Ruberoid-SemiBold.eot');
+  src: local('Ruberoid Semi Bold'), local('Ruberoid-SemiBold'),
+  url('/fonts/Ruberoid/Ruberoid-SemiBold.eot?#iefix') format('embedded-opentype'),
+  url('/fonts/Ruberoid/Ruberoid-SemiBold.woff2') format('woff2'),
+  url('/fonts/Ruberoid/Ruberoid-SemiBold.woff') format('woff'),
+  url('/fonts/Ruberoid/Ruberoid-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Ruberoid';
+  src: url('/fonts/Ruberoid/Ruberoid-ExtraBold.eot');
+  src: local('Ruberoid Extra Bold'), local('Ruberoid-ExtraBold'),
+  url('/fonts/Ruberoid/Ruberoid-ExtraBold.eot?#iefix') format('embedded-opentype'),
+  url('/fonts/Ruberoid/Ruberoid-ExtraBold.woff2') format('woff2'),
+  url('/fonts/Ruberoid/Ruberoid-ExtraBold.woff') format('woff'),
+  url('/fonts/Ruberoid/Ruberoid-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Segoe-UI';
+  src: local("Segoe UI"),
+  url('/fonts/Segoe-UI/Segoe-UI.woff2') format('woff2'),
+  url('/fonts/Segoe-UI/Segoe-UI.woff') format('woff'),
+  url('/fonts/Segoe-UI/Segoe-UI.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe-UI';
+  src: url('/fonts/Segoe-UI/Segoe-UI-Light.woff2') format('woff2'),
+  url('/fonts/Segoe-UI/Segoe-UI-Light.woff') format('woff'),
+  url('/fonts/Segoe-UI/Segoe-UI-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe-UI';
+  src: url('/fonts/Segoe-UI/Segoe-UI-Semibold.woff2') format('woff2'),
+  url('/fonts/Segoe-UI/Segoe-UI-Semibold.woff') format('woff'),
+  url('/fonts/Segoe-UI/Segoe-UI-Semibold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Segoe-UI';
+  src: local("Segoe UI Bold"),
+  url('/fonts/Segoe-UI/Segoe-UI-Bold.woff2') format('woff2'),
+  url('/fonts/Segoe-UI/Segoe-UI-Bold.woff') format('woff'),
+  url('/fonts/Segoe-UI/Segoe-UI-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

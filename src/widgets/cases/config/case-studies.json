@@ -1,0 +1,710 @@
+[
+  {
+    "id": "bbk-magnit",
+    "title": "Новый канал продаж: 5,5 млн ₽ при ДРР 2%",
+    "category": "marketplaces",
+    "platform": "magnit-market",
+    "client": "BBK Store",
+    "niche": "электроника",
+    "sourceRow": 5,
+    "metrics": [
+      {
+        "label": "Оборот нового канала",
+        "value": "5,5 млн ₽"
+      },
+      {
+        "label": "Средний ДРР",
+        "value": "2%"
+      },
+      {
+        "label": "Экономия на продвижении",
+        "value": "900 000 ₽"
+      }
+    ],
+    "summary": "Запустили канал и согласовали push-уведомления, промоакции и баннеры для продвижения.",
+    "period": "3 месяца",
+    "clientHref": "https://mm.ru/official-partner-bbk",
+    "sourceLinks": [
+      "https://mm.ru/official-partner-bbk"
+    ],
+    "logoSrc": "/img/case-bbk-store.png"
+  },
+  {
+    "id": "animal-wildberries",
+    "title": "Рост охватов на 58% и заказов на 21% при ДРР 8%",
+    "category": "marketplaces",
+    "platform": "wildberries",
+    "client": "«Анимал»",
+    "niche": "ветаптека",
+    "sourceRow": 3,
+    "metrics": [
+      {
+        "label": "Рост переходов",
+        "value": "+58%"
+      },
+      {
+        "label": "Рост заказов",
+        "value": "+21%"
+      },
+      {
+        "label": "Показы рекламы",
+        "value": "×2"
+      }
+    ],
+    "summary": "Масштабировали рекламу и расширили воронку от переходов в карточку до корзины (+37%), удержав ДРР на 8%.",
+    "period": "сентябрь — октябрь 2026",
+    "clientHref": "https://www.wildberries.ru/seller/1177802",
+    "sourceLinks": [
+      "https://www.wildberries.ru/seller/1177802"
+    ],
+    "logoSrc": "/img/case-animal.png"
+  },
+  {
+    "id": "bunker-megamarket",
+    "title": "Запуск на Мегамаркете: 3,8 млн ₽ за ноябрь",
+    "category": "marketplaces",
+    "platform": "megamarket",
+    "client": "Bunker comp",
+    "niche": "бытовая техника и электроника",
+    "sourceRow": 4,
+    "metrics": [
+      {
+        "label": "Оборот за ноябрь",
+        "value": "3,8 млн ₽"
+      },
+      {
+        "label": "ДРР на рекламу",
+        "value": "менее 1%"
+      },
+      {
+        "label": "Подготовлено SKU",
+        "value": "337"
+      }
+    ],
+    "summary": "Перенесли и оформили 337 артикулов, настроили логистику, согласовали условия работы и получили 50 000 бонусов на продвижение.",
+    "period": "октябрь — ноябрь 2026 (1 месяц)",
+    "clientHref": "https://megamarket.ru/shop/bunker-komp/",
+    "sourceLinks": [
+      "https://megamarket.ru/shop/bunker-komp/"
+    ],
+    "logoSrc": "/img/clients/bunker-comp.svg",
+    "logoSource": "https://static.tildacdn.com/tild6630-3163-4434-a431-386662326463/favicon.svg"
+  },
+  {
+    "id": "vollwerk-vk",
+    "title": "Более 1 600 подписчиков в новое сообщество по 11 ₽",
+    "category": "smm",
+    "platform": "vk",
+    "client": "Vollwerk",
+    "niche": "бытовая техника для дома и авто",
+    "sourceRow": 6,
+    "metrics": [
+      {
+        "label": "Новых подписчиков",
+        "value": "1 600+"
+      },
+      {
+        "label": "Цена подписчика",
+        "value": "11 ₽"
+      },
+      {
+        "label": "Рост сообщества",
+        "value": "с 16"
+      }
+    ],
+    "summary": "Запустили новое сообщество через совместный розыгрыш со смежным пабликом и бартерные интеграции у блогеров.",
+    "period": "май — август 2026",
+    "clientHref": "https://vk.ru/vollwerk",
+    "sourceLinks": [
+      "https://vk.ru/vollwerk"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/XgceVgw7i5T-Vg",
+    "logoSrc": "/img/clients/vollwerk.svg"
+  },
+  {
+    "id": "scorpena-vk",
+    "title": "Рост охвата сообщества в 14,4 раза",
+    "category": "smm",
+    "platform": "vk",
+    "client": "SCORPENA",
+    "niche": "снаряжение для подводной охоты",
+    "sourceRow": 7,
+    "metrics": [
+      {
+        "label": "Охват сообщества",
+        "value": "×14,4"
+      },
+      {
+        "label": "Просмотры сообщества",
+        "value": "×7,4"
+      },
+      {
+        "label": "Просмотры постов",
+        "value": "133,8 тыс."
+      }
+    ],
+    "summary": "Пересобрали контент-стратегию с каруселями, подборками и шпаргалками и масштабировали форматы с лучшей органикой.",
+    "period": "июнь — сентябрь 2026",
+    "clientHref": "https://vk.ru/scorpenaru",
+    "sourceLinks": [
+      "https://vk.ru/scorpenaru"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/q4qau6R7Lcng8g",
+    "logoSrc": "/img/clients/scorpena.svg"
+  },
+  {
+    "id": "lite-mobile-yandex-kit",
+    "title": "Запуск интернет-магазина на Яндекс KIT с витриной на 9 287 товаров",
+    "category": "it",
+    "platform": "yandex-kit",
+    "client": "Lite-Mobile",
+    "niche": "электроника и бытовая техника",
+    "sourceRow": 8,
+    "metrics": [
+      {
+        "label": "Товаров на витрине",
+        "value": "9 287"
+      },
+      {
+        "label": "Заведено в каталог",
+        "value": "14 616"
+      }
+    ],
+    "summary": "Разработали главную страницу и страницу подбора товара для интернет-магазина Lite-Mobile на Яндекс KIT. Адаптировали интерфейс для компьютеров и смартфонов, организовали навигацию по каталогу. На витрине представлены 9 287 товаров, в каталог заведено 14 616 позиций.",
+    "period": "ноябрь 2026",
+    "clientHref": "https://lm-store.ru/",
+    "sourceLinks": [
+      "https://lm-store.ru/"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/sbvByf-acBoSXQ",
+    "logoSrc": "/img/clients/lite-mobile.svg"
+  },
+  {
+    "id": "aquaphor-yandex-direct",
+    "title": "Рост продаж фильтров в 20 раз при ДРР 15–17%",
+    "category": "performance",
+    "platform": "yandex-direct",
+    "client": "Аквафор",
+    "niche": "фильтры для очистки воды",
+    "sourceRow": 9,
+    "metrics": [
+      {
+        "label": "Выручка за период",
+        "value": "431 тыс. ₽"
+      },
+      {
+        "label": "Целевой ДРР",
+        "value": "15–17%"
+      },
+      {
+        "label": "Рост заказов к 3-й нед.",
+        "value": "+233%"
+      }
+    ],
+    "summary": "Запустили кампании по фиду, поиск, РСЯ и ретаргетинг, ежедневно отключая неэффективные площадки и наращивая бюджет.",
+    "period": "ноябрь 2026 (23 дня)",
+    "clientHref": "https://аквафор.shop/",
+    "sourceLinks": [
+      "https://аквафор.shop/"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/k9faQeANd_TzSg",
+    "logoSrc": "/img/clients/aquaphor.svg"
+  },
+  {
+    "id": "vollwerk-dzen",
+    "title": "До 1 257+ органических показов на статью в Дзене",
+    "category": "smm",
+    "platform": "dzen",
+    "client": "Vollwerk",
+    "niche": "бытовая техника для дома и авто",
+    "sourceRow": 10,
+    "metrics": [
+      {
+        "label": "Макс. показов статьи",
+        "value": "1 257+"
+      },
+      {
+        "label": "Обычный охват статьи",
+        "value": "300–500"
+      },
+      {
+        "label": "Бюджет на промо",
+        "value": "0 ₽"
+      }
+    ],
+    "summary": "Подключили Дзен как дополнительный канал с прикладными статьями о выборе и бытовом применении техники.",
+    "period": "май — август 2026",
+    "clientHref": "https://dzen.ru/vollwerk?share_to=link",
+    "sourceLinks": [
+      "https://dzen.ru/vollwerk?share_to=link"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/XgceVgw7i5T-Vg",
+    "logoSrc": "/img/clients/vollwerk.svg"
+  },
+  {
+    "id": "ihelper-vk-ads",
+    "title": "311 подписчиков из VK Рекламы со снижением цены до 81 ₽",
+    "category": "performance",
+    "platform": "vk-ads",
+    "client": "iHelper",
+    "niche": "маркетинговое агентство",
+    "sourceRow": 11,
+    "metrics": [
+      {
+        "label": "Подписчиков привлечено",
+        "value": "311"
+      },
+      {
+        "label": "Цена подписки в финале",
+        "value": "81 ₽"
+      },
+      {
+        "label": "Средняя цена за период",
+        "value": "243 ₽"
+      }
+    ],
+    "summary": "Протестировали интересы и ключи, затем масштабировали связку на аудиторию конкурентов и выросли с 32 до 85 подписок в неделю.",
+    "period": "апрель — май 2026",
+    "clientHref": "https://vk.ru/ihelperagency",
+    "sourceLinks": [
+      "https://vk.ru/ihelperagency"
+    ],
+    "logoSrc": "/img/brand/ihelper-mark.svg"
+  },
+  {
+    "id": "vollwerk-vk-video",
+    "title": "174 700 просмотров на 6 бартерных VK Клипах у блогеров",
+    "category": "smm",
+    "platform": "vk-video",
+    "client": "Vollwerk",
+    "niche": "бытовая техника для дома и авто",
+    "sourceRow": 12,
+    "metrics": [
+      {
+        "label": "Просмотров по 6 клипам",
+        "value": "174 700"
+      },
+      {
+        "label": "Лучший ролик",
+        "value": "143 900"
+      },
+      {
+        "label": "Бартерные размещения",
+        "value": "0 ₽"
+      }
+    ],
+    "summary": "Организовали шесть бартерных интеграций с блогерами в формате VK Клипов для роста узнаваемости бренда.",
+    "period": "май — август 2026",
+    "clientHref": "https://vk.ru/clip-234797054_456239851",
+    "sourceLinks": [
+      "https://vk.ru/clip-234797054_456239851",
+      "https://vk.ru/clip-59578250_456240777",
+      "https://vk.ru/clip-197859242_456239328",
+      "https://vk.ru/clip-205060326_456239514",
+      "https://vk.ru/clip-211491888_456243706",
+      "https://vk.ru/clip-212193978_456239173"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/XgceVgw7i5T-Vg",
+    "logoSrc": "/img/clients/vollwerk.svg"
+  },
+  {
+    "id": "scorpena-vk-video",
+    "title": "107 тыс. просмотров на одном VK Клипе в рекомендациях",
+    "category": "smm",
+    "platform": "vk-video",
+    "client": "SCORPENA",
+    "niche": "снаряжение для подводной охоты",
+    "sourceRow": 13,
+    "metrics": [
+      {
+        "label": "Просмотров лучшего клипа",
+        "value": "107 тыс."
+      },
+      {
+        "label": "Лайков на лучшем клипе",
+        "value": "1,4 тыс."
+      },
+      {
+        "label": "Досматриваемость",
+        "value": "28%"
+      }
+    ],
+    "summary": "Нашли структуру динамичных роликов под рекомендации VK Клипов и вывели серию видео на десятки тысяч просмотров.",
+    "period": "июнь — сентябрь 2026",
+    "clientHref": "https://vk.ru/clip-54631623_456243482",
+    "sourceLinks": [
+      "https://vk.ru/clip-54631623_456243482",
+      "https://vk.ru/clip-54631623_456243321",
+      "https://vk.ru/clip-54631623_456243440"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/q4qau6R7Lcng8g",
+    "logoSrc": "/img/clients/scorpena.svg"
+  },
+  {
+    "id": "inmixton-vk-video",
+    "title": "149 400 просмотров на серии VK-роликов для спорттоваров",
+    "category": "smm",
+    "platform": "vk-video",
+    "client": "inMixton",
+    "niche": "товары для спорта",
+    "sourceRow": 14,
+    "metrics": [
+      {
+        "label": "Флагманский VK-ролик",
+        "value": "100 000"
+      },
+      {
+        "label": "Органика следующих видео",
+        "value": "49 400"
+      },
+      {
+        "label": "Просмотров на YouTube",
+        "value": "~2 000"
+      }
+    ],
+    "summary": "Развивали видеоконтент на VK и YouTube: получили «Корону» на флагманском ролике и закрепили результат органикой.",
+    "period": "декабрь 2025 — февраль 2026",
+    "clientHref": "https://vk.ru/clip-234258459_456239043",
+    "sourceLinks": [
+      "https://vk.ru/clip-234258459_456239043",
+      "https://vk.ru/clip-234258459_456239054",
+      "https://vk.ru/clip-234258459_456239055"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/W0AWUr1_xrr-tg"
+  },
+  {
+    "id": "smileking-vk-video",
+    "title": "314 000 просмотров на одном VK-ролике для зоотоваров",
+    "category": "smm",
+    "platform": "vk-video",
+    "client": "SmileKing",
+    "niche": "товары для животных",
+    "sourceRow": 15,
+    "metrics": [
+      {
+        "label": "Лучший VK-ролик",
+        "value": "314 000"
+      },
+      {
+        "label": "Кросс-постинг в YouTube",
+        "value": "4 ролика"
+      },
+      {
+        "label": "Просмотров на YouTube",
+        "value": "1,2–1,4 тыс."
+      }
+    ],
+    "summary": "Выстроили регулярный выпуск видео для VK и YouTube, получив 314 тыс. просмотров на одном ролике и доп. охват на YouTube.",
+    "period": "декабрь 2025 — март 2026",
+    "clientHref": "https://vk.ru/clip-234382034_456239671",
+    "sourceLinks": [
+      "https://vk.ru/clip-234382034_456239671"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/SFs3DHnHAQvflA",
+    "logoSrc": "/img/clients/smileking.svg"
+  },
+  {
+    "id": "sundays-yandex",
+    "title": "Рост оборота в 2,2 раза до 32,4 млн ₽ при снижении ДРР",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "Sundays",
+    "niche": "мебель",
+    "sourceRow": 16,
+    "metrics": [
+      {
+        "label": "Оборот за месяц",
+        "value": "32,4 млн ₽"
+      },
+      {
+        "label": "Рост заказов",
+        "value": "+123,4%"
+      },
+      {
+        "label": "ДРР",
+        "value": "5,4%"
+      }
+    ],
+    "summary": "Перестроили рекламные кампании, оптимизировали выдачу, выделили локомотивные категории и наладили контроль остатков.",
+    "period": "апрель — май 2026 (40 дней)",
+    "clientHref": "https://market.yandex.ru/business--sundays/949600",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--sundays/949600"
+    ],
+    "logoSrc": "/img/case-sundays.svg"
+  },
+  {
+    "id": "bbk-yandex",
+    "title": "Рост оборота на 304,8% за ноябрь на Яндекс Маркете",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "ТД ББК",
+    "niche": "электроника и бытовая техника",
+    "sourceRow": 17,
+    "metrics": [
+      {
+        "label": "Рост оборота",
+        "value": "+304,8%"
+      },
+      {
+        "label": "В корзину",
+        "value": "+223,5%"
+      },
+      {
+        "label": "Рост кликов",
+        "value": "+182,2%"
+      }
+    ],
+    "summary": "Согласовали повышенный СПП, перестроили продвижение в рамках целевого ДРР, подключили реферальную программу и наладили поставки FBY.",
+    "period": "ноябрь 2026",
+    "clientHref": "https://market.yandex.ru/business--torgovyi-dom-bbk/1998577",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--torgovyi-dom-bbk/1998577"
+    ],
+    "logoSrc": "/img/clients/bbk-cyan-v1.webp",
+    "logoSource": "Восстановлено imagegen по образцу пользователя от 11.12.2026"
+  },
+  {
+    "id": "mebel24-yandex",
+    "title": "Устранение перерасхода по скидкам в акциях до 7%",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "Мебель24",
+    "niche": "мебель",
+    "sourceRow": 18,
+    "metrics": [
+      {
+        "label": "Снижение скидки",
+        "value": "с 22% до 15%"
+      },
+      {
+        "label": "Контроль цен",
+        "value": "100%"
+      },
+      {
+        "label": "Маржинальность",
+        "value": "сохранена"
+      }
+    ],
+    "summary": "Нашли ошибку в настройках фида из-за расхождения цен в карточке и каталоге, исправили выгрузку и убрали лишние скидки.",
+    "clientHref": "https://market.yandex.ru/business--mebel-241/83200050",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--mebel-241/83200050"
+    ],
+    "logoSrc": "/img/clients/crm/5d10a9288c4a12ff7cd36f6929a2416d.png",
+    "logoSource": "Pyrus: поле «Логотип», бренд Мебель24"
+  },
+  {
+    "id": "bonecrusher-yandex",
+    "title": "Приёмка проблемной поставки на 45 шт. без возврата со склада",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "Bonecrusher",
+    "niche": "бытовая техника",
+    "sourceRow": 19,
+    "metrics": [
+      {
+        "label": "Принято товара",
+        "value": "45 шт."
+      },
+      {
+        "label": "Возврат со склада",
+        "value": "0 ₽"
+      },
+      {
+        "label": "Допоставка",
+        "value": "виртуальная"
+      }
+    ],
+    "summary": "Решили проблему со старыми штрихкодами через виртуальную допоставку — партию приняли и вернули в продажу без вывоза.",
+    "clientHref": "https://market.yandex.ru/business--bonecrusher-magazin-proizvoditelia/62863167",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--bonecrusher-magazin-proizvoditelia/62863167"
+    ],
+    "logoSrc": "/img/clients/bonecrusher.svg",
+    "logoSource": "https://bonecrusher.ru/templates/assets/imgs/logo.svg"
+  },
+  {
+    "id": "profi-hobby-yandex",
+    "title": "Сохранение продаж в Чёрную пятницу при сбое склада FBS",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "PROFI-HOBBY",
+    "niche": "товары для творчества и хобби",
+    "sourceRow": 20,
+    "metrics": [
+      {
+        "label": "Простой отгрузок",
+        "value": "0 дней"
+      },
+      {
+        "label": "Ошибки остатков",
+        "value": "исправлены за 1 день"
+      },
+      {
+        "label": "Позиции в акции",
+        "value": "сохранены"
+      }
+    ],
+    "summary": "Оперативно создали дублирующий склад при отключении СЦ Строгино, сняли лимиты новичка и устранили ошибки нулевых остатков.",
+    "period": "ноябрь 2026",
+    "clientHref": "https://market.yandex.ru/business--profi-hobby/114354862",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--profi-hobby/114354862"
+    ],
+    "logoSrc": "/img/clients/crm/0abb5daec8e37767cbed55ab3d6d8bb3.png",
+    "logoSource": "Pyrus: поле «Логотип», бренд PROFI&HOBBY"
+  },
+  {
+    "id": "scorpena-ozon",
+    "title": "Рост суммы заказов на OZON на 76,5% до 29,24 млн ₽",
+    "category": "marketplaces",
+    "platform": "ozon",
+    "client": "Scorpena",
+    "niche": "товары для спорта и отдыха",
+    "sourceRow": 21,
+    "metrics": [
+      {
+        "label": "Сумма заказов",
+        "value": "29,24 млн ₽"
+      },
+      {
+        "label": "Рост показов",
+        "value": "+176,3%"
+      },
+      {
+        "label": "Заказано товаров",
+        "value": "+48,0%"
+      }
+    ],
+    "summary": "Запустили рекламу на OZON, настроили интеграцию с ВКонтакте, доработали SEO карточек и обновили инфографику под категории бренда.",
+    "period": "июль — сентябрь 2026",
+    "clientHref": "https://www.ozon.ru/seller/scorpena/",
+    "sourceLinks": [
+      "https://www.ozon.ru/seller/scorpena/"
+    ],
+    "logoSrc": "/img/clients/scorpena.svg"
+  },
+  {
+    "id": "vitamin-online-yandex",
+    "title": "Подготовка 2 042 SKU к новым правилам маркировки без стопа продаж",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "Витамин Онлайн",
+    "niche": "БАДы и витамины",
+    "sourceRow": 22,
+    "metrics": [
+      {
+        "label": "Подготовлено SKU",
+        "value": "2 042"
+      },
+      {
+        "label": "Остановка продаж",
+        "value": "0 дней"
+      },
+      {
+        "label": "Срок подготовки",
+        "value": "1 месяц"
+      }
+    ],
+    "summary": "Собрали и загрузили в каталог разрешительную документацию, коды ТН ВЭД, ОКПД и GTIN на весь ассортимент до вступления закона в силу.",
+    "period": "сентябрь 2026",
+    "clientHref": "https://market.yandex.ru/business--vitamin-online/692774",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--vitamin-online/692774"
+    ]
+  },
+  {
+    "id": "lite-mobile-yandex",
+    "title": "Рост квартального оборота на 53,7% до 82,9 млн ₽",
+    "category": "marketplaces",
+    "platform": "yandex-market",
+    "client": "Lite-Mobile",
+    "niche": "электроника и бытовая техника",
+    "sourceRow": 23,
+    "metrics": [
+      {
+        "label": "Оборот во II кв.",
+        "value": "82,9 млн ₽"
+      },
+      {
+        "label": "Рост GMV",
+        "value": "+53,7%"
+      },
+      {
+        "label": "В корзину",
+        "value": "+27,2%"
+      }
+    ],
+    "summary": "Выстроили продвижение магазина на Яндекс Маркете: обновили карточки товаров, наладили поставки и согласовали участие в акциях площадки. Во II квартале 2026 года оборот вырос на 53,7% до 82,9 млн ₽.",
+    "period": "II квартал 2026",
+    "clientHref": "https://market.yandex.ru/business--lite-mobile/897701",
+    "sourceLinks": [
+      "https://market.yandex.ru/business--lite-mobile/897701"
+    ],
+    "logoSrc": "/img/clients/lite-mobile.svg"
+  },
+  {
+    "id": "ellumy-vk",
+    "title": "1 000+ просмотров и ER 12,4% на старте нового бренда",
+    "category": "smm",
+    "platform": "vk",
+    "client": "ELLUMY",
+    "niche": "женская гигиена",
+    "sourceRow": 24,
+    "metrics": [
+      {
+        "label": "Просмотры на старте",
+        "value": "1 000+"
+      },
+      {
+        "label": "Макс. вовлечённость",
+        "value": "ER 12,4%"
+      },
+      {
+        "label": "Новых подписчиков",
+        "value": "45"
+      }
+    ],
+    "summary": "Разработали визуальную концепцию и запустили контент без платного продвижения, получив органический охват и первые запросы на покупку.",
+    "period": "май — июль 2026",
+    "clientHref": "https://vk.ru/ellumy",
+    "sourceLinks": [
+      "https://vk.ru/ellumy",
+      "https://www.instagram.com/ellumy.ru?dmpr=MWdrd2VyNHNtb3pqZQ=="
+    ],
+    "logoSource": "https://disk.yandex.ru/d/W0AWUr1_xrr-tg",
+    "logoSrc": "/img/clients/ellumy.svg"
+  },
+  {
+    "id": "tvoy-uyut-yandex-kit",
+    "title": "Кастомная витрина и страница \"Подбор\" на Яндекс KIT",
+    "category": "it",
+    "platform": "yandex-kit",
+    "client": "Твой Уют",
+    "niche": "электроника и бытовая техника",
+    "sourceRow": 25,
+    "metrics": [
+      {
+        "label": "Товаров на витрине",
+        "value": "17 870"
+      },
+      {
+        "label": "Заведено в каталог",
+        "value": "17 870"
+      },
+      {
+        "label": "Кастомная верстка",
+        "value": "100%"
+      }
+    ],
+    "summary": "Собрали уникальную страницу, которая отражает все направления товаров, которые предсталвены в магазине и помогает отфильтровать товары по запросу покупателя, чтобы упростить выбор",
+    "period": "ноябрь 2026",
+    "clientHref": "https://tmuniseller.com/podbor",
+    "sourceLinks": [
+      "https://tmuniseller.com/podbor"
+    ],
+    "logoSource": "https://disk.yandex.ru/d/dL29nMHo9gIdEA",
+    "logoSrc": "/img/clients/tvoy-uyut.svg"
+  }
+]

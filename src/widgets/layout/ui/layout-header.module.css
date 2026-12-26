@@ -1,0 +1,337 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: rgba(11, 14, 20, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.09);
+  color: #f3f6fb;
+  font-family:
+    var(--landing-inter), system-ui,
+    sans-serif;
+}
+.fixed {
+  position: fixed;
+  inset: 0 0 auto;
+}
+.inner {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #98a2b3;
+  font-size: 14px;
+}
+.nav a,
+.nav button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.nav a:hover,
+.nav button:hover {
+  color: #f3f6fb;
+}
+.sectionIcon {
+  display: none;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.primary,
+.secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease;
+}
+.primary {
+  background: #2563eb;
+  color: white;
+}
+.primary:hover {
+  background: #3b82f6;
+}
+.secondary {
+  background: #182030;
+  color: #f3f6fb;
+  border-color: rgba(
+    255,
+    255,
+    255,
+    0.18
+  );
+}
+.secondary:hover {
+  border-color: rgba(
+    255,
+    255,
+    255,
+    0.32
+  );
+}
+.header :is(a, button):focus-visible {
+  outline: 2px solid #9ec0ff;
+  outline-offset: 4px;
+}
+.servicesPanel {
+  background: #0b0e14;
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.09);
+}
+.servicesPanelInner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 20px;
+}
+@media (max-width: 991px) {
+  .inner {
+    min-height: 64px;
+    padding: 10px 20px;
+  }
+  .nav,
+  .actions {
+    display: none;
+  }
+}
+:global([data-showcase]) .header {
+  top: 0;
+  display: grid;
+  align-items: center;
+  width: min(1510px, 96%);
+  margin-inline: auto;
+  min-height: var(--header-h);
+  background: none;
+  backdrop-filter: none;
+  border: 0;
+  color: var(--ink);
+  pointer-events: none;
+}
+:global([data-showcase]) .inner {
+  pointer-events: auto;
+  max-width: none;
+  min-height: calc(var(--header-h) * 0.79);
+  padding: clamp(7px, 0.75vw, 13px) clamp(10px, 1.35vw, 22px) clamp(7px, 0.75vw, 13px)
+    clamp(16px, 2.25vw, 40px);
+  background: linear-gradient(135deg, #fffffff5, #f4f6ffd9);
+  box-shadow: var(--lift);
+  backdrop-filter: blur(20px);
+  border-radius: clamp(17px, 1.55vw, 26px);
+}
+.nav {
+  gap: clamp(1px, 0.65vw, 12px);
+  font-size: clamp(15px, 1.36vw, 22px);
+  font-weight: 550;
+  color: inherit;
+  letter-spacing: -0.03em;
+}
+.nav :is(a, button) {
+  position: relative;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5em 0.88em;
+  border-radius: 0.9em;
+}
+.nav :is(a, button):hover,
+.nav [aria-current="page"],
+.nav [aria-expanded="true"] {
+  background: #dbeafe;
+  color: #143a91;
+}
+.secondary,
+.secondary:hover {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  border: 0;
+  background: #c9d2fb44;
+  color: inherit;
+}
+.secondary:hover {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+.secondary span {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+@media (max-width: 1130px) {
+  .nav :is(a, button) {
+    padding-inline: 0.6em;
+  }
+  .actions {
+    gap: 4px;
+  }
+}
+@media (max-width: 991px) {
+  :global([data-showcase]) .header {
+    width: calc(100% - 24px);
+  }
+  .header:has([data-cases-trigger][aria-current="page"]) {
+    background: #f6f8ff;
+  }
+  :global([data-showcase]) .header::before {
+    content: "";
+    position: fixed;
+    inset: auto 0 0;
+    height: var(--mobile-nav-space);
+    background: linear-gradient(transparent, #f6f8ffed 70%, #f6f8ff);
+    pointer-events: none;
+  }
+  :global([data-showcase]) .header:has(.nav[aria-hidden="true"]) {
+    align-items: start;
+    padding-top: 5px;
+  }
+  :global([data-showcase]) .inner {
+    min-height: 52px;
+    /* Keep the fixed section bar anchored to the viewport. */
+    backdrop-filter: none;
+    background: linear-gradient(135deg, #fff, #f4f6ff);
+    gap: 0 10px;
+    padding-block: 4px;
+  }
+  :global([data-showcase]) .inner > a {
+    min-height: 44px;
+  }
+  :global([data-showcase]) .actions {
+    display: flex;
+    margin-left: auto;
+  }
+  :global([data-showcase]) .header .actions .primary {
+    min-height: 44px;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+  :global([data-showcase]) .inner > button[aria-expanded] {
+    display: none;
+  }
+  :global([data-showcase]) .actions .secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+  }
+  :global([data-showcase]) .nav {
+    position: fixed;
+    inset-inline: 0;
+    bottom: var(--mobile-nav-gap);
+    margin-inline: auto;
+    width: min(460px, 100% - clamp(16px, 100vw - 304px, 28px));
+    height: var(--mobile-nav-height);
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    padding: 6px;
+    border-radius: 32px;
+    background: #101b34;
+    box-shadow: 0 7px 18px #0d24562b;
+  }
+  :global([data-showcase]) .nav :is(a, button) {
+    flex: 1 0 44px;
+    padding: 0;
+    min-width: 44px;
+    border-radius: 25px;
+    background: transparent;
+    color: #d9e4ff;
+    font-size: 12px;
+    line-height: 1.1;
+    letter-spacing: -.025em;
+    touch-action: manipulation;
+  }
+  :global([data-showcase]) .nav .sectionIcon {
+    display: block;
+    flex: none;
+  }
+  :global([data-showcase]) .nav [data-cursor-hint] {
+    display: none;
+  }
+  :global([data-showcase]) .nav .sectionName {
+    max-width: 0;
+    overflow: hidden;
+    opacity: 0;
+  }
+  :global([data-showcase]) .nav :is(a, button)[aria-current="page"] {
+    flex-basis: clamp(104px, 32vw, 122px);
+    font-size: clamp(11px, 3.4vw, 12px);
+    background: #2259ed;
+    color: #fff;
+    font-weight: 710;
+  }
+  :global([data-showcase]) .nav [aria-current="page"] .sectionName {
+    max-width: 88px;
+    margin-left: 5px;
+    opacity: 1;
+  }
+  :global([data-showcase]) .nav :is(a, button):focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+  }
+  .secondary,
+  .inner :is(.nav, .actions)[aria-hidden="true"] {
+    display: none;
+  }
+}
+@media (max-width: 991px) and (prefers-reduced-motion: no-preference) {
+  :global([data-showcase]) .nav :is(a, button) {
+    transition: flex-basis .29s cubic-bezier(.25,.85,.3,1), background-color .17s, color .17s;
+  }
+  .nav .sectionName { transition: max-width .29s ease, opacity .2s, margin-left .24s; }
+  .nav .sectionIcon { transition: transform .16s ease; }
+  .nav :active > .sectionIcon { transform: scale(.91); }
+}
+@media (max-width: 480px) {
+  .primary svg {
+    display: none;
+  }
+  :global([data-showcase]) .inner {
+    column-gap: 6px;
+    padding-left: 12px;
+  }
+  .inner > button svg {
+    width: 28px;
+  }
+}
+@media (max-width: 370px) {
+  :global([data-showcase]) .inner { padding-inline: 8px; column-gap: 4px; }
+  :global([data-showcase]) .header .actions .primary {
+    padding: 6px;
+    font-size: 12px;
+  }
+}

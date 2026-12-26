@@ -1,0 +1,55 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: #f3f6fb !important;
+  text-decoration: none !important;
+}
+a.brand:hover {
+  color: #9ec0ff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+.brand strong {
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.brand img {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  object-fit: contain;
+  padding: 3px;
+  background: #f8faff;
+  border-radius: 6px;
+}
+.brand .lightLogo {
+  background: #182030;
+}
+.initials {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid #ffffff2e;
+  background: #182030;
+  color: #9ec0ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.brand:focus-visible {
+  outline: 2px solid #9ec0ff;
+  outline-offset: 4px;
+}
+
+
+:global([data-showcase]) .brand .initials {
+  background: #e2e8ff;
+  color: #203eaa;
+}

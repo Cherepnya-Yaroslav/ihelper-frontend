@@ -1,0 +1,56 @@
+/* Retain the standard desktop error layout. */
+.error {
+  background: white;
+  color: black;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  --divider: #0005;
+}
+.error main { display: flex; align-items: center; }
+.error section { display: none; }
+.error h1 {
+  font-size: 24px;
+  font-weight: 500;
+  border-right: 1px solid var(--divider);
+  padding-right: 23px;
+  margin: 0 20px 0 0;
+  line-height: 49px;
+}
+.error h2 { margin: 0; font-weight: 400; font-size: 14px; line-height: 49px; }
+@media (prefers-color-scheme: dark) {
+  .error { background: black; color: white; --divider: #fff5; }
+}
+@media (max-width: 991px) {
+  .error {
+    color: #0b1026;
+    background: #f6f8ff;
+    min-height: 100svh;
+  }
+  .error main { display: block; padding: 24px; max-width: 360px; }
+  .error main > h2 { display: none; }
+  .error section { display: block; }
+  .error h1 {
+    font-size: 44px;
+    font-weight: 800;
+    color: #2563eb;
+    border: none;
+    padding: 0;
+    margin: 0 0 12px;
+  }
+  .error section h2 { font-size: 25px; line-height: 1.1; font-weight: 750; letter-spacing: -.03em; }
+  .error p { color: #41506b; line-height: 1.45; margin: 14px 0 24px; }
+  .error nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .error a {
+    min-height: 46px;
+    display: grid;
+    place-items: center;
+    color: #1d4ed8;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .error a:first-child { background: #2563eb; color: white; border-radius: 12px; grid-column: 1 / -1; }
+}

@@ -1,0 +1,49 @@
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  text-align: center;
+  color: var(--subtle);
+  text-decoration: none;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.marquee .logo:focus-visible {
+  outline-offset: -3px;
+  border-radius: 10px;
+}
+.logo img {
+  width: min(78%, 138px);
+  height: clamp(27px, 2.55vw, 40px);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  /* Keep opaque white backdrops white so multiply removes them. */
+  filter: grayscale(1) brightness(.63) contrast(4.5);
+  opacity: .65;
+  transition: opacity .18s;
+}
+.marquee img[alt="BBK"] { width: min(58%, 96px); }
+.marquee img[alt="MARSHALL"] { filter: grayscale(1) invert(1) contrast(3); }
+.marquee img:is([alt="VIPE Sound"], [alt="RESTARTBIO"], [data-tone="dark"]) { filter: brightness(0); }
+.marquee img:is([alt="Moleco"], [alt="Скай"], [alt="SCORPENA"], [alt="WISENT"]) {
+  height: clamp(34px, 3.25vw, 48px);
+}
+.marquee img[alt="SuperStep"] {
+  width: min(80%, 144px);
+  height: auto;
+  aspect-ratio: 128 / 28;
+  object-fit: fill;
+}
+.logo[data-link] { cursor: pointer; }
+.logo:is(a, [data-link]):is(:hover, :focus-visible) img { opacity: 1; }
+@container (max-width: 700px) {
+  .logo img { max-height: 26px; }
+}
+
+/* The strip already moves. Keep offscreen, lazy logos out of the animation loop. */
+.marquee .logo img[data-loading-image="pending"] {
+  animation: none;
+  background-image: none;
+  filter: none;
+}

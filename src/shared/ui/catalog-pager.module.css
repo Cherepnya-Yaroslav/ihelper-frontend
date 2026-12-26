@@ -1,0 +1,17 @@
+.pager, .pager button { display: flex; align-items: center; }
+.pager {
+  gap: clamp(4px, 1vw, 18px);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(15px, 1.32vw, 21px);
+  font-weight: 550;
+  letter-spacing: -.018em;
+  color: var(--ink);
+}
+.pager button {
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--action);
+}
+.pager button:hover { background: #e5edff; }

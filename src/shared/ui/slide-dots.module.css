@@ -1,0 +1,20 @@
+.dots { display: flex; justify-content: center; align-items: center; }
+.dots button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+}
+.dots button::after {
+  content: "";
+  background: #98a7c8;
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+}
+.dots button[aria-current]::after { background: var(--action, #2357ec); width: 24px; }
+.dots button:focus-visible { outline: 2px solid #264aed; }
+@media (prefers-reduced-motion: no-preference) {
+  .dots button::after { transition: width 180ms ease-out, background-color 180ms; }
+}

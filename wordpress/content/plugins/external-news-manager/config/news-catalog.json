@@ -1,0 +1,117 @@
+{
+  "directions": [
+    {
+      "id": "marketplaces",
+      "label": "Маркетплейсы"
+    },
+    {
+      "id": "performance",
+      "label": "Перформанс-маркетинг"
+    },
+    {
+      "id": "smm",
+      "label": "Соцсети и продвижение"
+    },
+    {
+      "id": "it",
+      "label": "Технические настройки и запуск"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "wildberries",
+      "label": "Wildberries",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "ozon",
+      "label": "OZON",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "yandex-market",
+      "label": "Яндекс Маркет",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "megamarket",
+      "label": "Мегамаркет",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "magnit-market",
+      "label": "Магнит Маркет",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "sportmaster",
+      "label": "Спортмастер",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "mvideo-eldorado",
+      "label": "М.Видео — Эльдорадо",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "avito",
+      "label": "Avito",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "lamoda",
+      "label": "Lamoda",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "vseinstrumenti",
+      "label": "ВсеИнструменты.ру",
+      "direction": "marketplaces"
+    },
+    {
+      "id": "yandex-direct",
+      "label": "Яндекс Директ",
+      "direction": "performance"
+    },
+    {
+      "id": "vk-ads",
+      "label": "VK Реклама",
+      "direction": "performance"
+    },
+    {
+      "id": "vk",
+      "label": "ВКонтакте",
+      "direction": "smm"
+    },
+    {
+      "id": "dzen",
+      "label": "Дзен",
+      "direction": "smm"
+    },
+    {
+      "id": "vk-video",
+      "label": "VK Видео",
+      "direction": "smm"
+    },
+    {
+      "id": "rutube",
+      "label": "Rutube",
+      "direction": "smm"
+    },
+    {
+      "id": "yandex-kit",
+      "label": "Яндекс Кит",
+      "direction": "it"
+    }
+  ],
+  "types": [
+    {
+      "id": "news",
+      "label": "Новости"
+    },
+    {
+      "id": "tips",
+      "label": "Лайфхак"
+    }
+  ]
+}

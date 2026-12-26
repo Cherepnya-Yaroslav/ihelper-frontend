@@ -1,0 +1,202 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(365px, 1fr);
+  gap: clamp(24px, 2.6vw, 42px);
+}
+.documents {
+  display: grid;
+  gap: clamp(10px, 1.1vw, 16px);
+}
+.document,
+.company {
+  background: var(--glass);
+  box-shadow: var(--lift);
+  border-radius: var(--info-radius);
+  min-width: 0;
+}
+.document {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--info-gap);
+  padding: clamp(18px, 1.6vw, 28px) clamp(18px, 2vw, 32px);
+  transition: transform 200ms ease-out, color 180ms ease;
+}
+.icon {
+  width: clamp(30px, 3vw, 46px);
+  height: auto;
+  color: var(--action);
+  stroke-width: 1.6;
+  fill: #e6ebff;
+}
+.document strong {
+  display: block;
+  line-height: 1.16;
+  font-size: clamp(20px, 1.7vw, 28px);
+  font-weight: 780;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.description,
+.address {
+  display: block;
+  margin-top: 7px;
+  color: var(--subtle);
+  font-size: clamp(14px, 1.08vw, 17px);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.arrow {
+  width: clamp(40px, 3.3vw, 50px);
+  aspect-ratio: 1;
+  background: #e9edff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transition: color 180ms ease, background 180ms ease;
+}
+.document:is(:hover, :focus-visible) {
+  color: var(--action);
+  transform: translateY(-2px);
+}
+.document:is(:hover, :focus-visible) .arrow {
+  background: var(--action);
+  color: white;
+}
+.company {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(24px, 2vw, 36px);
+  gap: 16px;
+  font-size: clamp(16px, 1.3vw, 20px);
+}
+.identity {
+  display: grid;
+  grid-template-columns: 1fr 40%;
+  align-items: center;
+}
+.identity p {
+  margin-bottom: 10px;
+  font: 650 13px/1.2 ui-monospace, monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.company h2 {
+  font-size: clamp(20px, 1.7vw, 28px);
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+.address {
+  margin: 0;
+}
+.registration {
+  padding-block: 12px;
+  border-block: 1px dashed #b6c1dc;
+}
+.number {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.8em 1fr auto;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--subtle);
+}
+.number strong {
+  color: var(--ink);
+  font-weight: 650;
+  user-select: all;
+}
+.number button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--action);
+  border-radius: 12px;
+}
+.number button:hover {
+  background-color: #e5eaff;
+}
+.number svg,
+.contacts svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+.number [role="status"]:not(:empty) {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  background: var(--ink);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.contacts {
+  display: grid;
+  justify-items: start;
+  font-style: normal;
+}
+.contacts h2 {
+  margin-bottom: 8px;
+  font-size: 1.14em;
+}
+.contacts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  gap: 0.6em;
+  font-weight: 570;
+  letter-spacing: -0.025em;
+}
+.contacts svg,
+.contacts a:hover {
+  color: var(--action);
+}
+@media (max-width: 940px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .company {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+    align-content: start;
+    align-items: center;
+  }
+  .registration {
+    grid-column: 2;
+    grid-row: 1;
+    border-top: 0;
+    padding-top: 0;
+  }
+}
+@media (max-width: 660px) {
+  .company {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .registration {
+    grid-area: auto;
+    border-top: 1px dashed #b6c1dc;
+    padding-block: 8px;
+  }
+  .identity {
+    grid-template-columns: 1fr min(35%, 140px);
+  }
+  .identity h2 { font-size: clamp(17px, 5vw, 21px); }
+  .document {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 18px;
+    align-items: start;
+  }
+  .icon { display: none; }
+  .document strong { font-size: clamp(17px, 4.7vw, 21px); }
+  .arrow { width: 32px; }
+  .arrow svg { width: 20px; }
+}

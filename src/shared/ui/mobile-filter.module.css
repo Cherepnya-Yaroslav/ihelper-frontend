@@ -1,0 +1,83 @@
+.root {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+}
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  min-height: 44px;
+  width: 100%;
+  padding: 8px clamp(8px, 2.6vw, 14px);
+  background: linear-gradient(125deg, #fff, #eff4ff);
+  border: 1px solid #bdcdf5;
+  border-radius: 12px;
+  color: #173795;
+  font-size: clamp(13px, 3.65vw, 15px);
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+.trigger span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.trigger svg { flex: none; width: 16px; height: 16px; }
+:global(#cases-panel) .trigger {
+  height: 100%;
+  padding-block: 5px;
+  text-align: left;
+  line-height: 1.15;
+}
+:global(#cases-panel) .trigger span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+.trigger:is([data-selected="true"], [aria-expanded="true"]) {
+  border-color: #4671eb;
+  background: #e3ecff;
+}
+.panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  width: max(100%, min(318px, 100vw - 48px));
+  display: flex;
+  flex-direction: column;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #dbe3f8;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px #142b6733;
+  color: #11152b;
+}
+.panel[data-align="right"] { left: auto; right: 0; }
+.list { max-height: 266px; overflow-y: auto; overscroll-behavior: contain; }
+.list button {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  padding: 8px 10px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.list [aria-pressed="true"] { background: #eaf1ff; color: #173db5; }
+.root :is(input, button):focus-visible { outline: 2px solid #2855cc; outline-offset: -2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .trigger svg { transition: transform .18s ease; }
+  .panel { animation: expand .16s ease-out; }
+  @keyframes expand { from { opacity: 0; } }
+}
+@media (max-width: 355px) {
+  .trigger { padding-inline: 6px; gap: 2px; }
+  .trigger svg { width: 13px; }
+  :global(#cases-panel) .trigger { font-size: 12px; }
+}

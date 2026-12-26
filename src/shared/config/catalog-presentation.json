@@ -1,0 +1,25 @@
+{
+  "batchSize": 3,
+  "featuredCases": [
+    "sundays-yandex",
+    "aquaphor-yandex-direct",
+    "smileking-vk-video"
+  ],
+  "featuredReviews": [
+    "rev-mebel24",
+    "rev-labbra",
+    "rev-diamant-online"
+  ],
+  "reviewCarousel": [
+    "rev-velostrana",
+    "rev-karcher",
+    "rev-sundays",
+    "rev-mebel24",
+    "rev-puls",
+    "rev-smileking",
+    "rev-r-climate",
+    "rev-maxler",
+    "rev-bbk-yandex",
+    "rev-3smart-effect"
+  ]
+}
