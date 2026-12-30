@@ -8,7 +8,6 @@ import { LoadingImage } from "@/shared/ui/loading-image";
 import {
   LayoutContent,
   LayoutContext,
-  LayoutFooter,
   LayoutHeader
 } from "@/widgets/layout";
 import type { Metadata } from "next";
@@ -83,7 +82,6 @@ export default function TermsOfferPage() {
           </div>
         </section>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

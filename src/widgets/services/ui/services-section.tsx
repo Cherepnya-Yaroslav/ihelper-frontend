@@ -50,25 +50,32 @@ function isPlainClick(event: MouseEvent) {
   return event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
 }
 
-function ProjectLink({ card, query }: Pick<CardProps, "card" | "query">) {
+function ProjectLink({ card, query, action }: {
+  card?: ServiceCardData;
+  query: string;
+  action?: string;
+}) {
   const { openLead } = useLeadRequest();
   const params = writeSiteFilters(query, { direction: "all", platforms: [] });
   params.delete("case");
   params.delete("review");
   params.set("modal", "services");
-  params.set("service", card.id);
+  if (card) params.set("service", card.id);
+  else params.delete("service");
   return (
     <a
-      className={card.kind === "Тариф" ? "showcase-action" : styles.connect}
+      className={action ? styles.connect : "showcase-action"}
+      aria-label={action && card ? `${action} — ${card.title}` : undefined}
+      aria-describedby={card && !action ? `title-${card.id}` : undefined}
       aria-haspopup="dialog"
       href={"/?" + params + "#services-contacts"}
       onClick={(event) => {
         if (!isPlainClick(event)) return;
         event.preventDefault();
-        openLead({ serviceId: card.id });
+        openLead({ serviceId: card?.id });
       }}
     >
-      Обсудить проект <ArrowRight aria-hidden />
+      {action ?? "Обсудить проект"} <ArrowRight aria-hidden />
     </a>
   );
 }
@@ -111,11 +118,11 @@ function TariffPrice({ price }: { price: string }) {
 
 type TariffProps = CardProps & {
   card: TariffCard;
-  expanded: boolean;
-  onToggle?: () => void;
+  compact: boolean;
+  onSelect: () => void;
 };
 
-function Tariff({ card, query, selected, onExplore, expanded, onToggle }: TariffProps) {
+function Tariff({ card, query, selected, onExplore, compact, onSelect }: TariffProps) {
   const offer = offers.find((item) => item.id === card.id);
   if (!offer) return null;
   return (
@@ -127,35 +134,55 @@ function Tariff({ card, query, selected, onExplore, expanded, onToggle }: Tariff
     >
       <div className={styles.summary}>
         <div className={styles.tariffTitle}>
-          <h3>{card.title}</h3>
+          <h3 id={`title-${card.id}`}>{card.title}</h3>
           <span>{card.kind}</span>
         </div>
         <TariffPrice price={offer.price} />
-        {onToggle && <button
+        {compact && <button
           className={styles.planToggle}
           type="button"
           aria-label={`Состав тарифа «${card.title}»`}
-          aria-expanded={expanded}
+          aria-expanded={selected}
           aria-controls={`plan-${card.id}`}
-          onClick={onToggle}
+          onClick={onSelect}
         >
           <ChevronDown size={21} aria-hidden />
         </button>}
       </div>
-      <div className={styles.planDetails} id={`plan-${card.id}`} data-expanded={expanded}>
+      <div className={styles.planDetails} id={`plan-${card.id}`} data-expanded={selected}>
         <ul className={styles.composition}>
           {card.features.map((task) => (
             <li key={task}><Check aria-hidden size={16} /><span>{task}</span></li>
           ))}
         </ul>
-        <ProjectLink card={card} query={query} />
+        {compact && selected && <ProjectLink card={card} query={query} />}
         <div className={styles.links}>
+          {!compact && (
+            <button
+              className={styles.pick}
+              type="button"
+              aria-pressed={selected}
+              aria-label={`Выбрать тариф «${card.title}»`}
+              onClick={onSelect}
+            >
+              <span aria-hidden>{selected && <Check size={14} />}</span>
+              {selected ? "Выбран" : "Выбрать"}
+            </button>
+          )}
           <ExploreLinks card={card} query={query} onExplore={onExplore} />
         </div>
       </div>
     </article>
   );
 }
+
+const extraActions: Record<string, string> = {
+  logo: "Заказать логотип",
+  banner: "Заказать баннер",
+  audit: "Запросить аудит",
+  consultation: "Записаться на консультацию",
+  "it-support": "Описать задачу"
+};
 
 function AdditionalService({ card, query, selected }: CardProps) {
   const offer = offers.find((item) => item.id === card.id);
@@ -166,7 +193,15 @@ function AdditionalService({ card, query, selected }: CardProps) {
       <h3>{card.title}</h3>
       {card.kind !== "Айхелпер ХАБ" && <p>{card.summary}</p>}
       <strong>{offer.price.replace("за оформление карточки", "за карточку")}</strong>
-      <ProjectLink card={card} query={query} />
+      {card.kind === "Айхелпер ХАБ" ? (
+        <details name="hub-service" className={styles.details}>
+          <summary>Что входит <ChevronDown size={16} aria-hidden /></summary>
+          <p>{offer.description}</p>
+          <ProjectLink card={card} query={query} action="Запросить расчёт" />
+        </details>
+      ) : (
+        <ProjectLink card={card} query={query} action={extraActions[card.id] ?? "Запросить расчёт"} />
+      )}
     </article>
   );
 }
@@ -179,7 +214,6 @@ export function ServicesSection({ active, embedded = false, headingLevel = 2, on
   const isActive = active ?? (!embedded || search.get("modal") === "services");
   const [selected, setSelected] = useState<ServiceCardData>();
   const compact = useMediaQuery("(max-width: 900px)");
-  const [expandedPlan, setExpandedPlan] = useState<string>();
   const [extrasOpen, setExtrasOpen] = useState(false);
   useEffect(() => {
     if (!isActive) return;
@@ -189,14 +223,13 @@ export function ServicesSection({ active, embedded = false, headingLevel = 2, on
       const isGroup = anchor === "services-hub" || anchor === "services-extra";
       const target = isGroup ? undefined : cardFromLocation(request, anchor);
       setSelected(target);
-      setExpandedPlan(target?.kind === "Тариф" ? target.id : undefined);
       setExtrasOpen(anchor === "services-extra" || Boolean(target && extraCards.includes(target)));
       cancelAnimationFrame(frame);
       if ((!target && !isGroup) || anchor === "services-contacts" || anchor === "services-quote") return;
       frame = requestAnimationFrame(() => {
         const destination = document.getElementById(target ? "service-" + target.id : anchor);
         destination?.scrollIntoView({ block: target && target.kind !== "Тариф" ? "center" : "start" });
-        const controls = destination?.querySelectorAll<HTMLElement>("button, a");
+        const controls = destination?.querySelectorAll<HTMLElement>("button, a, summary");
         Array.from(controls ?? []).find(control => control.getClientRects().length)?.focus({ preventScroll: true });
       });
     };
@@ -207,6 +240,18 @@ export function ServicesSection({ active, embedded = false, headingLevel = 2, on
       window.removeEventListener("hashchange", sync);
     };
   }, [request, isActive]);
+
+  const chosenTariff = selected?.kind === "Тариф" ? selected : undefined;
+
+  function selectTariff(card: TariffCard) {
+    const closing = selected === card;
+    setSelected(closing ? undefined : card);
+    if (compact && !closing) {
+      requestAnimationFrame(() =>
+        document.getElementById("service-" + card.id)?.scrollIntoView?.({ block: "nearest" })
+      );
+    }
+  }
 
   function toggleExtras(event: MouseEvent<HTMLButtonElement>) {
     const toggle = event.currentTarget;
@@ -221,7 +266,10 @@ export function ServicesSection({ active, embedded = false, headingLevel = 2, on
 
   return withSiteTypography(
     <div className={"showcase-page " + styles.section}>
-      <Heading id="services-title" tabIndex={-1} className="showcase-section-title">Наши услуги</Heading>
+      <div className={styles.heading}>
+        <Heading id="services-title" tabIndex={-1} className="showcase-section-title">Наши услуги</Heading>
+        <span>Цены с НДС 22%</span>
+      </div>
       <div className={styles.shortcuts}>
         <a href="#services-hub">Айхелпер ХАБ <ArrowDown size={16} aria-hidden /></a>
         <a href="#services-extra" onClick={() => setExtrasOpen(true)}>Разовые услуги <ArrowDown size={16} aria-hidden /></a>
@@ -234,17 +282,16 @@ export function ServicesSection({ active, embedded = false, headingLevel = 2, on
             query={query}
             selected={selected === card}
             onExplore={onExplore}
-            expanded={expandedPlan === card.id}
-            onToggle={compact ? () => {
-              if (expandedPlan === card.id) return setExpandedPlan(undefined);
-              setExpandedPlan(card.id);
-              requestAnimationFrame(() =>
-                document.getElementById("service-" + card.id)?.scrollIntoView({ block: "nearest" })
-              );
-            } : undefined}
+            compact={compact}
+            onSelect={() => selectTariff(card)}
           />
         ))}
       </section>
+      {(!compact || !chosenTariff) && (
+        <div className={styles.discuss}>
+          <ProjectLink card={chosenTariff} query={query} />
+        </div>
+      )}
       <section id="services-hub" aria-labelledby="hub-title" className={styles.hub}>
         <div className={styles.intro}>
           <div>

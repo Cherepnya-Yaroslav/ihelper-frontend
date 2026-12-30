@@ -1,5 +1,5 @@
 import { ShimmerSkeleton } from "@/shared/ui/shimmer-skeleton";
-import { LayoutContent, LayoutContext, LayoutFooter, LayoutHeader } from "@/widgets/layout";
+import { LayoutContent, LayoutContext, LayoutHeader } from "@/widgets/layout";
 import { NewsSkeletons } from "@/widgets/infohub/ui/news-skeletons";
 import styles from "@/widgets/infohub/ui/infohub.module.css";
 
@@ -21,7 +21,6 @@ export default function NewsLoading() {
           </div>
         </div>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

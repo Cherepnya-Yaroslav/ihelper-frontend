@@ -122,6 +122,21 @@ it("opens a deep-linked mobile tariff without expanding the others", () => {
   expect(document.getElementById("plan-performance")).toHaveAttribute("data-expanded", "true");
 });
 
+it("passes the expanded mobile tariff to the shared action and clears it on collapse", () => {
+  mobile = true;
+  render(<ServicesSection />);
+  const action = () => screen.getByRole("link", { name: "Обсудить проект" });
+  const plans = screen.getAllByRole("button", { name: /^Состав тарифа/ });
+  fireEvent.click(plans[0]);
+  expect(action()).toHaveAttribute("href", expect.stringContaining("service=marketplaces"));
+  fireEvent.click(plans[1]);
+  expect(document.getElementById("plan-performance")).toContainElement(action());
+  expect(plans[0]).toHaveAttribute("aria-expanded", "false");
+  expect(action()).toHaveAttribute("href", expect.stringContaining("service=performance"));
+  fireEvent.click(plans[1]);
+  expect(action().getAttribute("href")).not.toContain("service=");
+});
+
 it("separates three priority tariffs, HUB services, extras and partners while preserving legacy links", () => {
   render(<ServicesSection />);
   expect(screen.queryByRole("button", { name: /^Состав тарифа/ })).toBeNull();
@@ -157,7 +172,11 @@ it("separates three priority tariffs, HUB services, extras and partners while pr
   ).toHaveLength(5);
   const extras = within(document.getElementById("services-extra")!);
   fireEvent.click(extras.getByRole("button", { name: "Разовые услуги", expanded: false }));
-  expect(extras.getAllByRole("link", { name: "Обсудить проект" })).toHaveLength(5);
+  for (const service of extraCards) {
+    const link = within(document.getElementById("service-" + service.id)!).getByRole("link");
+    expect(link).toHaveAttribute("href", expect.stringContaining("service=" + service.id));
+    expect(link).not.toHaveTextContent("Обсудить проект");
+  }
   expect(
     document.querySelectorAll(
       "[data-service-card]"
@@ -199,8 +218,9 @@ function selectService(id: string) {
 }
 
 function projectLink(card: HTMLElement) {
-  return within(card)
-    .getByRole("link", {name:"Обсудить проект"});
+  const choice = within(card).getByRole("button", { name: /^Выбрать тариф/ });
+  if (choice.getAttribute("aria-pressed") !== "true") fireEvent.click(choice);
+  return screen.getByRole("link", { name: "Обсудить проект" });
 }
 
 it("uses the revised SMM unit and preserves its daily composition and price in a named quote", async () => {
@@ -1104,7 +1124,7 @@ it("uses the revised Megamarket metrics and uses updated Sundays facts from the 
 it.each(tariffCards)("connects the selected tariff and writes $title in the visible comment and submitted request", async (tariff) => {
   render(<ServicesSection />);
   const card = selectService(tariff.id);
-  expect(within(card).getAllByRole("link").map((link) => link.textContent?.trim())).toEqual(["Обсудить проект", "Кейсы", "Отзывы"]);
+  expect(within(card).getAllByRole("link").map((link) => link.textContent?.trim())).toEqual(["Кейсы", "Отзывы"]);
   expect(projectLink(card)).toHaveAttribute("href",expect.stringContaining("service="+tariff.id));
   fireEvent.click(projectLink(card));
   expect(screen.getByLabelText("Комментарий")).toHaveValue(`Услуга: ${tariff.title}`);

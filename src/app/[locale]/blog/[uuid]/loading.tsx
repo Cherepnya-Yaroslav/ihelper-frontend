@@ -1,5 +1,5 @@
 import { ShimmerSkeleton } from "@/shared/ui/shimmer-skeleton";
-import { LayoutContent, LayoutContext, LayoutFooter, LayoutHeader } from "@/widgets/layout";
+import { LayoutContent, LayoutContext, LayoutHeader } from "@/widgets/layout";
 
 export default function ArticleLoading() {
   return (
@@ -40,7 +40,6 @@ export default function ArticleLoading() {
           </div>
         </div>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

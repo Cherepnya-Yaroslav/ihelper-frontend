@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import {
-  LayoutFooter,
+  LayoutViewport,
   LayoutHeader
 } from "@/widgets/layout";
 import styles from "./account-shell.module.css";
@@ -15,13 +15,12 @@ export function AccountShell({
 }) {
   return (
     <div className={styles.shell} data-showcase={centered ? "auth" : undefined}>
-      <LayoutHeader />
-      <main
-        className={`${styles.main} ${centered ? styles.centered : ""}`}
-      >
-        {children}
-      </main>
-      <LayoutFooter />
+      <LayoutViewport>
+        <LayoutHeader />
+        <main className={`${styles.main} ${centered ? styles.centered : ""}`}>
+          {children}
+        </main>
+      </LayoutViewport>
     </div>
   );
 }

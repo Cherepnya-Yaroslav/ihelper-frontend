@@ -23,8 +23,8 @@ describe("LayoutNavigation", () => {
     expect(onOpenModal).not.toHaveBeenCalled();
     expect(screen.getByText("Направления")).toBeInTheDocument();
     expect(
-      document.querySelector('a[href="/cabinet"]')
-    ).toBeInTheDocument();
+      screen.queryByRole("link", { name: "Верификация клиента" })
+    ).not.toBeInTheDocument();
   });
 
   it("keeps the mobile drawer fallback without a modal handler", () => {

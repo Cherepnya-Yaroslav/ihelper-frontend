@@ -29,13 +29,13 @@ describe("RootPage", () => {
     ).not.toBeInTheDocument();
   });
 
-  it("links the account entry to the site cabinet", () => {
+  it("hides the account entry by default", () => {
     render(<RootPage />);
 
     expect(
       document.querySelector(
-        'a[href="/cabinet"]'
+        'header a[aria-label="Верификация клиента"]'
       )
-    ).toBeInTheDocument();
+    ).not.toBeInTheDocument();
   });
 });

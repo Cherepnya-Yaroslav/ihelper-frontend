@@ -17,7 +17,7 @@ import {
   useRef,
   useState
 } from "react";
-import { LayoutFooter, LayoutHeader } from "@/widgets/layout";
+import { LayoutViewport, LayoutHeader } from "@/widgets/layout";
 import { ServicesSection } from "@/widgets/services/ui/services-section";
 import {
   isValidRussianPhone,
@@ -619,7 +619,7 @@ export function HomeLanding({
       data-home={isHomeView || undefined}
       data-has-promo={(isHomeView && promotions.length > 0) || undefined}
     >
-      <div className={styles.view}>
+      <LayoutViewport className={styles.view}>
         <LayoutHeader
           onRequestQuote={() => {
             const { direction } = readSiteFilters(window.location.search);
@@ -899,8 +899,7 @@ export function HomeLanding({
             </Modal>
           )}
         </main>
-      </div>
-      <LayoutFooter />
+      </LayoutViewport>
     </div>
   );
 }

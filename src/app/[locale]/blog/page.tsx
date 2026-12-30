@@ -7,7 +7,7 @@ import { usePublicationPages } from "@/widgets/infohub/ui/use-publication-pages"
 import { usePublicationCount } from "@/widgets/infohub/ui/use-publication-count";
 import { withTypography } from "@/shared/lib/typography";
 import { useSearchParams, useRouter } from "next/navigation";
-import { LayoutContent, LayoutContext, LayoutFooter, LayoutHeader } from "@/widgets/layout";
+import { LayoutContent, LayoutContext, LayoutHeader } from "@/widgets/layout";
 import { useGetCategoriesQuery } from "@/lib/api";
 import { InfohubPostCard } from "@/widgets/infohub/ui/infohub-post-card";
 import { PlatformFilter, ResetFilters } from "@/shared/ui/platform-filter";
@@ -279,7 +279,6 @@ export default function BlogPage() {
           </div>
         </div>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

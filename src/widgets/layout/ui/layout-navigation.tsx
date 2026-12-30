@@ -15,6 +15,7 @@ import {
 import BurgerMenuIcon from "@/shared/icons/burger-menu.svg";
 import AccordionTriggerIcon from "@/shared/icons/accordion-trigger.svg";
 import VkFillIcon from "@/shared/icons/vk-fill.svg";
+import { AccountEntry } from "./account-entry";
 import UiLink from "@/shared/ui/ui-link";
 import {
   headerNavItems,
@@ -218,14 +219,10 @@ export function LayoutNavigation({
                   >
                     Оставить заявку
                   </button>
-                  <UiLink
-                    href="/cabinet"
-                    aria-label="Верификация клиента"
+                  <AccountEntry
                     onClick={closeMenu}
                     className="flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-white/18 bg-[#182030] px-4 py-2 text-base font-semibold text-white transition hover:bg-[#243047]"
-                  >
-                    Верификация клиента
-                  </UiLink>
+                  />
                 </li>
               </ul>
             </nav>

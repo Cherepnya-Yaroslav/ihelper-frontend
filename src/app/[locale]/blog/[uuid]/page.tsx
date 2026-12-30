@@ -8,7 +8,6 @@ import {
 import {
   LayoutContent,
   LayoutContext,
-  LayoutFooter,
   LayoutHeader
 } from "@/widgets/layout";
 import TelegramIcon from "@/shared/icons/telegram-small.svg";
@@ -336,7 +335,6 @@ function BlogArticle() {
             <UiLink href={newsListHref} className="underline">Вернуться к новостям</UiLink>
           </div>
         </LayoutContent>
-        <LayoutFooter />
       </LayoutContext>
     );
   }
@@ -796,7 +794,6 @@ function BlogArticle() {
           {/* <SectionLatestPosts /> */}
         </div>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

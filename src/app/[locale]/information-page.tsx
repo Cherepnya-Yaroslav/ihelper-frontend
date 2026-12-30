@@ -1,6 +1,6 @@
 import { SpriteArt } from "@/shared/ui/loading-image";
 import type { ReactNode } from "react";
-import { LayoutContent, LayoutContext, LayoutFooter, LayoutHeader } from "@/widgets/layout";
+import { LayoutContent, LayoutContext, LayoutHeader } from "@/widgets/layout";
 import styles from "./information-page.module.css";
 
 export function InformationPage({
@@ -19,7 +19,6 @@ export function InformationPage({
           {children}
         </div>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

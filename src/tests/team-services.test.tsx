@@ -46,12 +46,16 @@ it("keeps all tariffs and HUB features visible, and expands only one-off service
   expect(toggle).toHaveAttribute("aria-controls", "extras-list");
   expect(document.getElementById("extras-list")).toHaveAttribute("inert");
   expect(document.getElementById("extras-list")).not.toBeVisible();
-  expect(screen.getAllByRole("link", { name: "Обсудить проект" })).toHaveLength(7);
+  expect(screen.getByText(/Цены с НДС 22%/)).toBeVisible();
+  const discuss = screen.getByRole("link", { name: "Обсудить проект" });
+  expect(discuss.getAttribute("href")).not.toContain("service=");
+  expect(screen.getAllByRole("link", { name: "Кейсы" })).toHaveLength(3);
+  expect(screen.getAllByRole("link", { name: "Отзывы" })).toHaveLength(3);
   fireEvent.click(toggle);
   expect(toggle).toHaveAttribute("aria-expanded", "true");
   expect(toggle).toHaveTextContent("Свернуть");
   expect(document.getElementById("extras-list")).not.toHaveAttribute("inert");
-  expect(screen.getAllByRole("link", { name: "Обсудить проект" })).toHaveLength(12);
+  expect(screen.getByRole("link", { name: "Обсудить проект" })).toBe(discuss);
   fireEvent.click(toggle);
   expect(document.getElementById("extras-list")).not.toBeVisible();
 });
@@ -77,7 +81,9 @@ it.each([
     expect(item).toBeVisible();
     expect(item).toHaveAttribute("data-selected", "true");
     expect(screen.getAllByRole("list")).toHaveLength(3);
-    expect(within(item).getByRole("link", { name: "Обсудить проект" })).toHaveAttribute(
+    const details = item.querySelector("summary");
+    if (details) fireEvent.click(details);
+    expect(within(item).getByRole("link")).toHaveAttribute(
       "href",
       expect.stringContaining("service=" + service)
     );

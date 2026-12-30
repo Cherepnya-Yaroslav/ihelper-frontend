@@ -61,6 +61,8 @@ it("changes the winter comparison at Moscow midnight on January 11, independentl
 });
 
 it("shows one section at a time and preserves the popup draft between sections", async () => {
+  // Keep the temporary KIT banner in its actual campaign window.
+  jest.setSystemTime(new Date("2026-12-20T12:00:00+03:00"));
   render(<HomeLanding />);
   const home =
     document.getElementById("home")!;
@@ -108,7 +110,7 @@ it("shows one section at a time and preserves the popup draft between sections",
   );
   fireEvent.click(screen.getByRole("button", { name: "Закрыть: Оставить заявку" }));
   // Closing via Back is asynchronous in browsers; mirror the resulting history in jsdom.
-  await act(async () => { jest.runOnlyPendingTimers(); });
+  await act(async () => { jest.advanceTimersByTime(50); });
   fireEvent.click(
     screen.getByRole("button", {
       name: "Кейсы"
@@ -150,7 +152,7 @@ it("shows one section at a time and preserves the popup draft between sections",
   fireEvent.click(screen.getByRole("button", { name: "Оставить заявку" }));
   expect(screen.getByLabelText("Имя")).toHaveValue("Анна");
   fireEvent.click(screen.getByRole("button", { name: "Закрыть: Оставить заявку" }));
-  await act(async () => { jest.runOnlyPendingTimers(); });
+  await act(async () => { jest.advanceTimersByTime(50); });
   expect(within(services).queryByRole("group", { name: "Услуги" })).not.toBeInTheDocument();
   fireEvent.click(
     screen.getByRole("link", {
@@ -386,6 +388,7 @@ it("opens tariffs from the team in one action and keeps campaign context", () =>
   expect(params.get("modal")).toBe("services");
   expect(params.get("utm_source")).toBe("team");
   expect(screen.getByRole("heading", { name: "Наши услуги" })).toBeVisible();
+  expect(document.querySelector('[data-cursor-hint="services-cases"]')).toBeNull();
   expect(screen.queryByRole("dialog")).toBeNull();
 });
 
@@ -394,7 +397,7 @@ it("separates the bonus sign-in from customer verification and hides the promoti
   const promo = screen.getByRole("link", { name: /2\s*000 бонусов/ });
   expect(promo).toHaveAttribute("href", "https://mp.ihelper-seller.com/?promo=BONUS2000");
   expect(promo).toHaveAttribute("target", "_blank");
-  expect(screen.getByRole("link", { name: "Верификация клиента" })).toHaveAttribute("href", "/cabinet");
+  expect(screen.queryByRole("link", { name: "Верификация клиента" })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "Кейсы" }));
   expect(promo).not.toBeInTheDocument();
   const cases = within(document.getElementById("cases-panel")!);

@@ -1,14 +1,19 @@
-import { PropsWithChildren } from "react";
+import type { PropsWithChildren } from "react";
+import { LayoutFooter } from "./layout-footer";
 
-export function LayoutContext(props: PropsWithChildren<{ showcase?: "news" | "info" }>) {
+export function LayoutViewport({ children, className = "" }: PropsWithChildren<{ className?: string }>) {
   return (
-    <div
-      data-showcase={props.showcase}
-      className={
-        props.showcase ? "min-h-svh flex flex-col" : "site-shell min-h-svh flex flex-col"
-      }
-    >
-      {props.children}
+    <>
+      <div className={`site-viewport ${className}`}>{children}</div>
+      <LayoutFooter />
+    </>
+  );
+}
+
+export function LayoutContext({ children, showcase }: PropsWithChildren<{ showcase?: "news" | "info" }>) {
+  return (
+    <div data-showcase={showcase} className={showcase ? undefined : "site-shell"}>
+      <LayoutViewport>{children}</LayoutViewport>
     </div>
   );
 }

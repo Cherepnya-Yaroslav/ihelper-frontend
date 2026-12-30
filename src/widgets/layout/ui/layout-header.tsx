@@ -1,9 +1,9 @@
 "use client";
 
-import { CursorHint } from "@/shared/ui/cursor-hint";
+import { AccountEntry } from "./account-entry";
 import { useLeadRequest } from "@/shared/ui/lead-request-provider";
 import { PromoCarousel } from "./promo-carousel";
-import {ArrowUpRight, UserRound} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { homePromotions, type Promotion } from "../config/promo";
 import { withTypography } from "@/shared/lib/typography";
 import { useSearchParams } from "next/navigation";
@@ -268,9 +268,6 @@ export function LayoutHeader({
                     }
                   >
                     <SectionLabel section={item.modal} label={item.label} />
-                    {item.modal === "cases" && sectionViews && isServicesOpen && (
-                      <CursorHint target="services-cases" />
-                    )}
                   </button>
                 ) : (
                   <UiLink
@@ -298,16 +295,7 @@ export function LayoutHeader({
             >
               Оставить заявку <ArrowUpRight size={19} aria-hidden />
             </button>
-            <UiLink
-              href="/cabinet"
-              aria-label="Верификация клиента"
-              title="Верификация клиента"
-              className={
-                styles.secondary
-              }
-            >
-              <UserRound aria-hidden size={21}/><span>Верификация клиента</span>
-            </UiLink>
+            <AccountEntry compact className={styles.secondary} />
           </div>
           <LayoutNavigation
             onRequestQuote={

@@ -5,7 +5,6 @@ import { withSiteTypography } from "@/shared/lib/typography";
 import {
   LayoutContent,
   LayoutContext,
-  LayoutFooter,
   LayoutHeader
 } from "@/widgets/layout";
 import UiLink from "@/shared/ui/ui-link";
@@ -1327,7 +1326,6 @@ export default function TermsTermsPage() {
           </div>
         </section>
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

@@ -184,13 +184,6 @@
   color: #1d4ed8;
   background: #dbeafe;
 }
-.secondary span {
-  position: absolute;
-  clip-path: inset(50%);
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-}
 @media (max-width: 1130px) {
   .nav :is(a, button) {
     padding-inline: 0.6em;
@@ -278,9 +271,6 @@
   :global([data-showcase]) .nav .sectionIcon {
     display: block;
     flex: none;
-  }
-  :global([data-showcase]) .nav [data-cursor-hint] {
-    display: none;
   }
   :global([data-showcase]) .nav .sectionName {
     max-width: 0;

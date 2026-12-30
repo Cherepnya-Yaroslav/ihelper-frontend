@@ -5,7 +5,6 @@ import { withSiteTypography } from "@/shared/lib/typography";
 import {
   LayoutContent,
   LayoutContext,
-  LayoutFooter,
   LayoutHeader
 } from "@/widgets/layout";
 import type { Metadata } from "next";
@@ -126,7 +125,6 @@ export default function TermsCookiesPage() {
           </div>
         </section>
       </LayoutContent>
-      <LayoutFooter/>
     </LayoutContext>
   );
 }

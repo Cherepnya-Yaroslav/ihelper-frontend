@@ -1,7 +1,6 @@
 import {
   LayoutContent,
   LayoutContext,
-  LayoutFooter,
   LayoutHeader
 } from "../../widgets/layout";
 import { SectionNotFound } from "../../widgets/section";
@@ -14,7 +13,6 @@ export default function NotFound() {
       <LayoutContent>
         <SectionNotFound />
       </LayoutContent>
-      <LayoutFooter />
     </LayoutContext>
   );
 }

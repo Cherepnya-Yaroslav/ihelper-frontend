@@ -19,16 +19,6 @@
     sans-serif;
   line-height: 1.45;
 }
-.landing[data-home] .view {
-  min-height: 100svh;
-  min-height: 100dvh;
-}
-@media (max-width: 991px) {
-  .view {
-    min-height: 100dvh;
-  }
-}
-.view,
 .view > main {
   flex: 1 0 auto;
   display: flex;

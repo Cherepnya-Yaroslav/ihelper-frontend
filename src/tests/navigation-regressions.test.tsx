@@ -5,14 +5,19 @@ import { LayoutHeader } from "@/widgets/layout/ui/layout-header";
 import { LayoutNavigation } from "@/widgets/layout/ui/layout-navigation";
 import { useModalNavigation } from "@/shared/lib/use-modal-navigation";
 
+import { AccountEntryProvider } from "@/widgets/layout/ui/account-entry";
+
+const mockPrefetch = jest.fn();
 const mockNavigate = jest.fn();
 const mockLinkClick = jest.fn();
 let mockQuery = "";
 jest.mock("next/navigation", () => ({
+  useRouter: () => ({ prefetch: mockPrefetch }),
   useSearchParams: () => new URLSearchParams(mockQuery)
 }));
 jest.mock("next/link", () => ({
   __esModule: true,
+  useLinkStatus: () => ({ pending: false }),
   default: ({ onClick, href, children, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
     <a {...props} href={href} onClick={(event) => {
       onClick?.(event);
@@ -159,11 +164,26 @@ describe("navigation regressions", () => {
   });
 
   it.each([undefined, jest.fn()])("opens the cabinet from the mobile menu (handler: %p)", handler => {
-    render(<LayoutNavigation onOpenModal={handler} />);
+    render(
+      <AccountEntryProvider href="/cabinet">
+        <LayoutNavigation onOpenModal={handler} />
+      </AccountEntryProvider>
+    );
     openMenu();
     fireEvent.click(screen.getByRole("link", { name: "Верификация клиента" }));
     expect(mockNavigate).toHaveBeenCalledWith("/cabinet");
     expect(screen.queryByText("Направления")).not.toBeInTheDocument();
+  });
+
+  it("prefetches the sign-in route on hover and focus when the guest entry is enabled", () => {
+    render(<AccountEntryProvider href="/login"><LayoutHeader /></AccountEntryProvider>);
+    const link = screen.getByRole("link", { name: "Верификация клиента" });
+    expect(link).toHaveAttribute("href", "/login");
+    fireEvent.mouseEnter(link);
+    expect(mockPrefetch).toHaveBeenCalledWith("/login");
+    mockPrefetch.mockClear();
+    fireEvent.focus(link);
+    expect(mockPrefetch).toHaveBeenCalledWith("/login");
   });
 
   it("follows mobile section links from standalone pages", () => {

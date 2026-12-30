@@ -1,5 +1,8 @@
 import "@/shared/server/fetch-logger";
 import { PropsWithChildren } from "react";
+import { cookies } from "next/headers";
+import { IHELPER_ID_COOKIE_NAME } from "@/server/ihelper-id/config";
+import { AccountEntryProvider } from "@/widgets/layout/ui/account-entry";
 import { NextIntlClientProvider } from "next-intl";
 import {
   Inter,
@@ -55,7 +58,13 @@ export const viewport: Viewport = {
   viewportFit: "cover"
 };
 
-export default function Layout({
+async function accountEntryHref() {
+  if (process.env.IHELPER_ACCOUNT_ENTRY_ENABLED !== "1") return null;
+  // This hint only saves a round trip. The destination still validates the session.
+  return (await cookies()).get(IHELPER_ID_COOKIE_NAME)?.value ? "/cabinet" : "/login";
+}
+
+export default async function Layout({
   children
 }: Readonly<PropsWithChildren>) {
   return (
@@ -64,7 +73,9 @@ export default function Layout({
         <NextIntlClientProvider>
           <ReduxProvider>
             <IA />
-            <LeadRequestProvider>{children}</LeadRequestProvider>
+            <AccountEntryProvider href={await accountEntryHref()}>
+              <LeadRequestProvider>{children}</LeadRequestProvider>
+            </AccountEntryProvider>
             <CookieConsent />
           </ReduxProvider>
         </NextIntlClientProvider>

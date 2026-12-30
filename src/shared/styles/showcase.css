@@ -1,3 +1,11 @@
+/* Let the header and content fill the first screen before the footer enters the flow. */
+.site-viewport {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
 [data-showcase],
 [role="dialog"][data-size="form"] {
   --ink: #0b1026;
